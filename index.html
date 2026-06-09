@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatives &amp; Superlatives — A2 Speaking Mastery Course</title>
+<style>
+:root{
+  --bg:#f4f7fb; --surface:#ffffff; --surface-2:#eef3fa; --text:#1d2733; --muted:#5b6b7d;
+  --primary:#3a6df0; --primary-2:#2f57c4; --accent:#ff7a59; --good:#1fa971; --bad:#e2495a;
+  --warn:#e8a33d; --line:#dce5f0; --shadow:0 6px 22px rgba(28,52,92,.10); --radius:16px;
+  --chip:#e7eefc; --chipText:#2f57c4;
+}
+html[data-theme="dark"]{
+  --bg:#0f1622; --surface:#172234; --surface-2:#1f2d44; --text:#e9eef6; --muted:#9fb0c5;
+  --primary:#5b8bff; --primary-2:#7aa2ff; --accent:#ff8c6b; --good:#34c98a; --bad:#ff6b7d;
+  --warn:#f0b75a; --line:#26344b; --shadow:0 6px 24px rgba(0,0,0,.45); --chip:#22324d; --chipText:#a9c4ff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.6;transition:background .3s,color .3s}
+h1,h2,h3,h4{line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:1.6rem;border-bottom:3px solid var(--primary);padding-bottom:.3em;margin-top:0}
+h3{font-size:1.2rem;color:var(--primary-2)}
+a{color:var(--primary)}
+p{margin:.5em 0}
+code{background:var(--surface-2);padding:.1em .4em;border-radius:6px;font-size:.92em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px}
+
+/* Header / dashboard */
+header.top{position:sticky;top:0;z-index:50;background:linear-gradient(120deg,var(--primary),var(--primary-2));
+  color:#fff;box-shadow:var(--shadow)}
+.top-inner{max-width:1080px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.15rem;letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+.brand .dot{background:var(--accent);width:14px;height:14px;border-radius:50%;display:inline-block}
+.dash{margin-left:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:12px;
+  padding:6px 12px;font-size:.85rem;display:flex;flex-direction:column;line-height:1.1;min-width:70px}
+.stat b{font-size:1.1rem}
+.toggle{cursor:pointer;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);color:#fff;
+  border-radius:999px;padding:8px 14px;font-weight:600;font-size:.85rem}
+.progress-wrap{width:100%;max-width:1080px;margin:0 auto;background:rgba(255,255,255,.25);height:6px}
+.progress-bar{height:6px;width:0;background:var(--accent);transition:width .5s}
+
+/* Nav tabs */
+nav.tabs{position:sticky;top:58px;z-index:40;background:var(--surface);border-bottom:1px solid var(--line);
+  box-shadow:0 4px 12px rgba(0,0,0,.04)}
+.tabs-inner{max-width:1080px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.tab-btn{white-space:nowrap;border:1px solid var(--line);background:var(--surface-2);color:var(--text);
+  border-radius:999px;padding:7px 14px;font-size:.85rem;cursor:pointer;font-weight:600;transition:.2s}
+.tab-btn:hover{border-color:var(--primary)}
+.tab-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* Sections / cards */
+section.panel{display:none;animation:fade .4s}
+section.panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;margin:18px 0;box-shadow:var(--shadow)}
+.lead{font-size:1.05rem;color:var(--muted)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:780px){.g2,.g3,.g4{grid-template-columns:1fr}.dash{width:100%;justify-content:flex-start}}
+.chip{display:inline-block;background:var(--chip);color:var(--chipText);border-radius:999px;
+  padding:3px 11px;font-size:.78rem;font-weight:700;margin:2px 4px 2px 0}
+.callout{border-left:5px solid var(--accent);background:var(--surface-2);border-radius:10px;padding:12px 16px;margin:12px 0}
+.callout.good{border-color:var(--good)}
+.callout.bad{border-color:var(--bad)}
+.callout.warn{border-color:var(--warn)}
+.muted{color:var(--muted)}
+ul.clean{margin:.4em 0;padding-left:1.2em}
+ul.clean li{margin:.25em 0}
+
+/* Tables */
+table.grm{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}
+table.grm th,table.grm td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+table.grm th{background:var(--surface-2);color:var(--primary-2)}
+table.grm tr:nth-child(even) td{background:var(--surface-2)}
+
+/* Flashcards */
+.fc-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.fc{perspective:1200px;height:230px;cursor:pointer}
+.fc-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip .fc-inner{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;border:1px solid var(--line);
+  padding:16px;display:flex;flex-direction:column;justify-content:center;background:var(--surface);box-shadow:var(--shadow)}
+.fc-front{align-items:center;text-align:center}
+.fc-front .word{font-size:1.8rem;font-weight:800;color:var(--primary-2)}
+.fc-front .ipa{color:var(--muted);font-style:italic}
+.fc-back{transform:rotateY(180deg);font-size:.86rem;overflow:auto}
+.fc-back b{color:var(--primary-2)}
+
+/* Quiz */
+.q{margin:14px 0;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.q .opts{display:grid;gap:8px;margin-top:8px}
+.opt{border:1px solid var(--line);background:var(--surface-2);border-radius:10px;padding:10px 12px;cursor:pointer;text-align:left;font-size:.95rem}
+.opt:hover{border-color:var(--primary)}
+.opt.correct{background:rgba(31,169,113,.18);border-color:var(--good)}
+.opt.wrong{background:rgba(226,73,90,.16);border-color:var(--bad)}
+.btn{background:var(--primary);color:#fff;border:none;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:.9rem}
+.btn:hover{background:var(--primary-2)}
+.btn.ghost{background:transparent;color:var(--primary);border:1px solid var(--primary)}
+.btn.accent{background:var(--accent)}
+.btn.small{padding:6px 11px;font-size:.8rem}
+
+/* Generators */
+.big-display{font-size:1.4rem;font-weight:700;text-align:center;padding:26px 16px;border-radius:14px;
+  background:var(--surface-2);border:1px dashed var(--primary);min-height:90px;display:flex;align-items:center;justify-content:center}
+.wheel-wrap{display:flex;flex-direction:column;align-items:center;gap:12px}
+#wheel{transition:transform 3.5s cubic-bezier(.17,.67,.2,1)}
+
+/* Sentence builder */
+.sb{margin:14px 0;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tokens,.drop{display:flex;flex-wrap:wrap;gap:8px;min-height:46px;padding:8px;border-radius:10px}
+.drop{border:2px dashed var(--line);background:var(--surface-2);margin-top:8px}
+.token{background:var(--chip);color:var(--chipText);border-radius:8px;padding:7px 12px;font-weight:600;cursor:grab;border:1px solid var(--line);user-select:none}
+.token.dragging{opacity:.4}
+.sb.solved .drop{border-color:var(--good);background:rgba(31,169,113,.12)}
+
+/* Bingo */
+.bingo{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.bingo .cell{aspect-ratio:1;border:1px solid var(--line);border-radius:8px;padding:6px;font-size:.72rem;
+  display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;background:var(--surface-2)}
+.bingo .cell.marked{background:var(--good);color:#fff;border-color:var(--good)}
+
+/* Badges */
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 13px;
+  background:var(--surface-2);opacity:.4;filter:grayscale(1);transition:.3s}
+.badge.earned{opacity:1;filter:none;border-color:var(--accent);box-shadow:0 0 0 2px rgba(255,122,89,.18)}
+.badge .ico{font-size:1.2rem}
+
+/* Recorder */
+.rec{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.rec .dot{width:10px;height:10px;border-radius:50%;background:var(--bad);display:none}
+.rec.recording .dot{display:inline-block;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.3}}
+
+/* Accordion */
+.acc-head{cursor:pointer;font-weight:700;padding:12px 14px;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:10px;margin-top:8px;display:flex;justify-content:space-between;align-items:center}
+.acc-body{display:none;padding:8px 14px;border:1px solid var(--line);border-top:none;border-radius:0 0 10px 10px}
+.acc-body.open{display:block}
+
+/* Confetti */
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:999}
+
+/* Print */
+@media print{
+  header.top,nav.tabs,.toggle,.btn,.no-print{display:none!important}
+  section.panel{display:block!important}
+  .card{box-shadow:none;page-break-inside:avoid}
+  body{background:#fff}
+}
+.section-num{font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:1px}
+.example-list{columns:2;column-gap:26px}
+.example-list li{break-inside:avoid}
+@media(max-width:680px){.example-list{columns:1}}
+.answer{color:var(--good);font-weight:700}
+details.key{margin-top:8px}
+details.key summary{cursor:pointer;font-weight:700;color:var(--primary)}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand"><span class="dot"></span> Comparatives &amp; Superlatives · A2 Speaking Mastery</div>
+    <div class="dash">
+      <div class="stat"><span>Score</span><b id="d-score">0</b></div>
+      <div class="stat"><span>Streak</span><b id="d-streak">0</b></div>
+      <div class="stat"><span>Badges</span><b id="d-badges">0 / 6</b></div>
+      <button class="toggle" id="themeBtn">🌙 Dark</button>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+</header>
+
+<nav class="tabs"><div class="tabs-inner" id="tabBar"></div></nav>
+
+<div class="wrap" id="content">
+
+<!-- ===================== HOME ===================== -->
+<section class="panel" id="p-home">
+  <div class="card">
+    <div class="section-num">SECTION 1 · COURSE OVERVIEW</div>
+    <h2>Bigger, Better, Best! 🏆</h2>
+    <p class="lead">A complete A2 speaking course that turns comparatives and superlatives into confident, fluent, real-life talk — and bridges you toward A2+ and early B1 / PET.</p>
+    <div class="grid g3">
+      <div class="callout"><b>Level</b><br>CEFR A2 → A2+ / early B1<br><span class="muted">PET (B1) preparation built in</span></div>
+      <div class="callout"><b>Audience</b><br>Teens &amp; adults<br><span class="muted">Classroom · online · self-study · speaking clubs</span></div>
+      <div class="callout"><b>Primary goal</b><br>Speaking fluency + vocabulary activation<br><span class="muted">Accuracy taught alongside</span></div>
+    </div>
+
+    <h3>Learning objectives — by the end you can…</h3>
+    <ul class="clean">
+      <li>Compare <b>two</b> things confidently (<i>cheaper than, more useful than</i>).</li>
+      <li>Compare <b>groups</b> with superlatives (<i>the cheapest, the most useful</i>).</li>
+      <li>Describe <b>differences</b> and <b>similarities</b> (<i>not as … as</i>).</li>
+      <li>Express opinions, <b>justify choices</b>, and discuss advantages &amp; disadvantages.</li>
+      <li>Take part in a <b>simple debate</b> and a PET-style photo comparison.</li>
+    </ul>
+
+    <h3>Success criteria (can-do checklist)</h3>
+    <table class="grm">
+      <tr><th>Skill</th><th>A2 success looks like…</th></tr>
+      <tr><td>Speaking</td><td>I make 3–4 correct comparisons about a familiar topic without long pauses.</td></tr>
+      <tr><td>Grammar</td><td>I choose <i>-er</i> vs <i>more</i> correctly most of the time; I use <i>than</i> and <i>the</i>.</td></tr>
+      <tr><td>Vocabulary</td><td>I can activate 40+ adjectives in speech with their comparative/superlative forms.</td></tr>
+      <tr><td>PET readiness</td><td>I can compare two photos and say which I prefer with reasons.</td></tr>
+    </table>
+
+    <div class="callout warn"><b>Teacher notes.</b> The course follows a PPP + light TBLT loop: present → structured input → controlled (interleaved) → communicative production → retrieval. Turkish-L1 errors (overusing <i>more</i>, dropping <i>than</i>/<i>the</i>) are pre-empted in Section "Mistakes". Keep correction to 2–3 items per speaking turn (Lyster &amp; Ranta) to protect fluency.</div>
+
+    <h3>Course roadmap</h3>
+    <div class="grid g4">
+      <div class="callout good"><b>1 · Build</b><br>Grammar forms + spelling rules</div>
+      <div class="callout good"><b>2 · Stock</b><br>Vocabulary bank + flashcards</div>
+      <div class="callout good"><b>3 · Speak</b><br>Frames → questions → tasks</div>
+      <div class="callout good"><b>4 · Perform</b><br>Games, PET, projects, test</div>
+    </div>
+    <p class="muted" style="margin-top:14px">💡 Tip: each correct quiz answer adds to your score and can unlock badges. Test yourself again in 24 hours and one week (spaced retrieval).</p>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 2 · WARM-UP ACTIVATION</div>
+    <h2>30 Warm-up Questions 🔥</h2>
+    <p class="lead">Click any card to flip it for a sample answer, follow-up, extension and useful words. Use the <b>🎲 Random</b> button to fire one at the class.</p>
+    <div class="fc-controls">
+      <button class="btn small" onclick="randomFrom('warmup')">🎲 Random warm-up</button>
+      <span class="big-display" id="warmup-display" style="font-size:1.1rem;flex:1;min-height:auto;padding:12px">Press the button to get a question…</span>
+    </div>
+    <div class="grid g2" id="warmup-grid"></div>
+  </div>
+</section>
+<!--END-HOME-->
+
+<!-- ===================== GRAMMAR ===================== -->
+<section class="panel" id="p-grammar">
+  <div class="card">
+    <div class="section-num">SECTIONS 4–6 · GRAMMAR MASTERY</div>
+    <h2>How comparatives &amp; superlatives work ⚙️</h2>
+    <p class="lead">Comparatives compare <b>two</b> things. Superlatives pick <b>one out of a group</b>. The form depends on how many syllables the adjective has.</p>
+    <table class="grm">
+      <tr><th>Type</th><th>Comparative (two)</th><th>Superlative (group)</th><th>Example pair</th></tr>
+      <tr><td>1 syllable</td><td>adj + <b>-er</b> + than</td><td><b>the</b> + adj + <b>-est</b></td><td>cheap → cheaper than → the cheapest</td></tr>
+      <tr><td>1 syllable (CVC)</td><td>double + <b>-er</b></td><td><b>the</b> double + <b>-est</b></td><td>big → bigger than → the biggest</td></tr>
+      <tr><td>ends in -y</td><td>-y → <b>-ier</b></td><td><b>the</b> -y → <b>-iest</b></td><td>happy → happier than → the happiest</td></tr>
+      <tr><td>2+ syllables</td><td><b>more</b> + adj + than</td><td><b>the most</b> + adj</td><td>useful → more useful → the most useful</td></tr>
+      <tr><td>irregular</td><td>special form + than</td><td><b>the</b> special form</td><td>good → better than → the best</td></tr>
+    </table>
+    <div class="callout bad"><b>Golden rule for Turkish speakers:</b> never use <b>more</b> AND <b>-er</b> together. ❌ <s>more bigger</s> · ✅ <b>bigger</b>. Use <i>-er/-est</i> OR <i>more/most</i> — never both.</div>
+  </div>
+
+  <div class="card">
+    <h3>① Short adjectives — add <code>-er / -est</code></h3>
+    <p class="muted">tall → taller than → the tallest. Pronunciation: <i>-er</i> is a weak /ə/ sound (<b>tall·ER</b> = /ˈtɔːlə/). <i>than</i> shrinks to /ðən/ in speech: <i>"taller'n me"</i>.</p>
+    <ol class="example-list">
+      <li>My bag is <b>cheaper than</b> yours.</li>
+      <li>Today is <b>colder than</b> yesterday.</li>
+      <li>He is <b>taller than</b> his brother.</li>
+      <li>This road is <b>longer than</b> that one.</li>
+      <li>The train is <b>faster than</b> the bus.</li>
+      <li>My room is <b>smaller than</b> the kitchen.</li>
+      <li>She is <b>older than</b> me.</li>
+      <li>This box is <b>lighter than</b> that box.</li>
+      <li>The test was <b>harder than</b> I thought.</li>
+      <li>Winter is <b>darker than</b> summer.</li>
+      <li>This chair is <b>cleaner than</b> that one.</li>
+      <li>The river is <b>deeper than</b> the lake here.</li>
+      <li>Your phone is <b>newer than</b> mine.</li>
+      <li>This street is <b>quieter than</b> the main road.</li>
+      <li>My coffee is <b>stronger than</b> tea.</li>
+      <li>This is <b>the cleanest</b> beach in the area.</li>
+      <li>Everest is <b>the highest</b> mountain on Earth.</li>
+      <li>He is <b>the fastest</b> runner in the class.</li>
+      <li>That was <b>the cheapest</b> ticket.</li>
+      <li>This is <b>the coldest</b> day this year.</li>
+      <li>She is <b>the smartest</b> student in the group.</li>
+      <li>It is <b>the longest</b> bridge in the city.</li>
+      <li>This is <b>the smallest</b> phone in the shop.</li>
+      <li>That is <b>the oldest</b> building in town.</li>
+      <li>He gave <b>the shortest</b> answer.</li>
+      <li>It is <b>the warmest</b> jacket I have.</li>
+      <li>This is <b>the tallest</b> tree in the park.</li>
+      <li>That café is <b>the nearest</b> one.</li>
+      <li>This was <b>the hardest</b> question.</li>
+      <li>Sunday is <b>the calmest</b> day for me.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>② Doubling rule — short + consonant-vowel-consonant</h3>
+    <p class="muted">When a one-syllable adjective ends in <b>consonant + vowel + consonant</b>, double the last letter: big → big<b>g</b>er, hot → hot<b>t</b>er, thin → thin<b>n</b>er. (Not for w/x/y: new → newer.)</p>
+    <ol class="example-list">
+      <li>An elephant is <b>bigger than</b> a dog.</li>
+      <li>Summer is <b>hotter than</b> spring.</li>
+      <li>This pencil is <b>thinner than</b> that pen.</li>
+      <li>My grades got <b>better</b>… and the gym got <b>fitter</b> people!</li>
+      <li>The soup is <b>hotter than</b> the tea.</li>
+      <li>This rope is <b>fatter than</b> that string.</li>
+      <li>He is <b>fitter than</b> me now.</li>
+      <li>The bag got <b>wetter than</b> the umbrella.</li>
+      <li>This knife is <b>sharper</b>… careful, it's the <b>biggest</b> one.</li>
+      <li>Their house is <b>bigger than</b> ours.</li>
+      <li>A truck is <b>bigger than</b> a car.</li>
+      <li>July is <b>hotter than</b> June.</li>
+      <li>This line is <b>thinner than</b> that line.</li>
+      <li>The second box is <b>wetter than</b> the first.</li>
+      <li>He is the <b>fittest</b> player on the team.</li>
+      <li>That is <b>the biggest</b> pizza on the menu.</li>
+      <li>This is <b>the hottest</b> sauce in the shop.</li>
+      <li>It was <b>the wettest</b> day of the week.</li>
+      <li>She has <b>the biggest</b> family in the class.</li>
+      <li>This is <b>the thinnest</b> laptop here.</li>
+      <li>Africa has some of <b>the hottest</b> places on Earth.</li>
+      <li>He is <b>the fittest</b> person I know.</li>
+      <li>That shop sells <b>the biggest</b> ice creams.</li>
+      <li>This is <b>the saddest</b> film I've seen.</li>
+      <li>It's <b>the maddest</b> idea ever!</li>
+      <li>My grandfather is <b>the biggest</b> fan of football.</li>
+      <li>This is <b>the hottest</b> summer in years.</li>
+      <li>That was <b>the biggest</b> surprise of my life.</li>
+      <li>This rope is <b>the thinnest</b> we have.</li>
+      <li>He told <b>the biggest</b> joke at the party.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>③ The -y rule — change <code>y → ier / iest</code></h3>
+    <p class="muted">happy → happ<b>ier</b> → the happ<b>iest</b>; easy → easier; busy → busier; friendly → friendlier.</p>
+    <ol class="example-list">
+      <li>I am <b>happier than</b> last year.</li>
+      <li>This exercise is <b>easier than</b> that one.</li>
+      <li>Monday is <b>busier than</b> Sunday.</li>
+      <li>Cats are <b>friendlier than</b> people think.</li>
+      <li>The sky is <b>prettier than</b> yesterday.</li>
+      <li>This room is <b>tidier than</b> mine.</li>
+      <li>The story got <b>funnier than</b> before.</li>
+      <li>She looks <b>healthier than</b> last month.</li>
+      <li>This town is <b>noisier than</b> my village.</li>
+      <li>The weather is <b>sunnier than</b> in winter.</li>
+      <li>His desk is <b>messier than</b> hers.</li>
+      <li>The lake is <b>muddier than</b> the river.</li>
+      <li>My new bike is <b>heavier than</b> the old one.</li>
+      <li>This pillow is <b>fluffier than</b> that one.</li>
+      <li>The dog is <b>luckier than</b> the cat today.</li>
+      <li>She is <b>the happiest</b> person in the office.</li>
+      <li>This is <b>the easiest</b> question on the test.</li>
+      <li>December is <b>the busiest</b> month for shops.</li>
+      <li>That is <b>the funniest</b> video on the internet.</li>
+      <li>He is <b>the friendliest</b> teacher in school.</li>
+      <li>This is <b>the prettiest</b> garden in the street.</li>
+      <li>It was <b>the sunniest</b> day of the holiday.</li>
+      <li>She has <b>the tidiest</b> bedroom at home.</li>
+      <li>That is <b>the heaviest</b> bag on the bus.</li>
+      <li>This is <b>the noisiest</b> class in the school.</li>
+      <li>He told <b>the silliest</b> story.</li>
+      <li>This is <b>the healthiest</b> meal here.</li>
+      <li>That is <b>the dirtiest</b> window in the house.</li>
+      <li>She is <b>the luckiest</b> player today.</li>
+      <li>This is <b>the cosiest</b> café in town.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>④ Long adjectives (2+ syllables) — use <code>more / the most</code></h3>
+    <p class="muted">expensive → <b>more</b> expensive → <b>the most</b> expensive. Do NOT add -er to long words. ❌ <s>expensiver</s>.</p>
+    <ol class="example-list">
+      <li>Gold is <b>more expensive than</b> silver.</li>
+      <li>This book is <b>more interesting than</b> that one.</li>
+      <li>A sofa is <b>more comfortable than</b> a chair.</li>
+      <li>Maths is <b>more difficult than</b> art for me.</li>
+      <li>This city is <b>more crowded than</b> my town.</li>
+      <li>Her job is <b>more stressful than</b> mine.</li>
+      <li>Online shopping is <b>more convenient than</b> the mall.</li>
+      <li>A plane is <b>more expensive than</b> a train.</li>
+      <li>This film is <b>more exciting than</b> the last one.</li>
+      <li>He is <b>more careful than</b> his friend.</li>
+      <li>This phone is <b>more powerful than</b> my old one.</li>
+      <li>Spring is <b>more beautiful than</b> winter here.</li>
+      <li>That route is <b>more dangerous than</b> this one.</li>
+      <li>She is <b>more patient than</b> me.</li>
+      <li>This recipe is <b>more delicious than</b> the other.</li>
+      <li>Tennis is <b>more popular than</b> golf here.</li>
+      <li>A laptop is <b>more portable than</b> a desktop.</li>
+      <li>This museum is <b>more famous than</b> that gallery.</li>
+      <li>The new plan is <b>more practical than</b> the old one.</li>
+      <li>His idea is <b>more creative than</b> mine.</li>
+      <li>This is <b>the most expensive</b> watch in the shop.</li>
+      <li>That is <b>the most interesting</b> book I've read.</li>
+      <li>This is <b>the most comfortable</b> bed in the hotel.</li>
+      <li>He is <b>the most careful</b> driver I know.</li>
+      <li>This is <b>the most popular</b> café in the city.</li>
+      <li>That was <b>the most exciting</b> match of the season.</li>
+      <li>She is <b>the most patient</b> nurse in the hospital.</li>
+      <li>This is <b>the most beautiful</b> beach in the country.</li>
+      <li>That is <b>the most dangerous</b> sport on the list.</li>
+      <li>This is <b>the most useful</b> app on my phone.</li>
+      <li>He is <b>the most talented</b> singer in the group.</li>
+      <li>It is <b>the most modern</b> building in town.</li>
+      <li>This is <b>the most delicious</b> cake I've tried.</li>
+      <li>That is <b>the most famous</b> museum in Paris.</li>
+      <li>This is <b>the most relaxing</b> place I know.</li>
+      <li>He is <b>the most generous</b> person in my family.</li>
+      <li>This is <b>the most reliable</b> car brand for us.</li>
+      <li>That is <b>the most boring</b> lesson of the week.</li>
+      <li>She is <b>the most ambitious</b> student in the class.</li>
+      <li>This is <b>the most affordable</b> plan for students.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>⑤ Irregular comparatives &amp; superlatives — learn by heart</h3>
+    <table class="grm">
+      <tr><th>Adjective</th><th>Comparative</th><th>Superlative</th></tr>
+      <tr><td>good</td><td>better than</td><td>the best</td></tr>
+      <tr><td>bad</td><td>worse than</td><td>the worst</td></tr>
+      <tr><td>far</td><td>farther / further than</td><td>the farthest / furthest</td></tr>
+      <tr><td>many / much</td><td>more than</td><td>the most</td></tr>
+      <tr><td>little</td><td>less than</td><td>the least</td></tr>
+    </table>
+    <ol class="example-list">
+      <li>This pizza is <b>better than</b> that one.</li>
+      <li>My day was <b>worse than</b> yesterday.</li>
+      <li>The shop is <b>farther than</b> the bank.</li>
+      <li>I have <b>more</b> homework <b>than</b> you.</li>
+      <li>I drink <b>less</b> coffee <b>than</b> before.</li>
+      <li>She sings <b>better than</b> her sister.</li>
+      <li>The traffic is <b>worse than</b> on Monday.</li>
+      <li>My house is <b>further</b> from school <b>than</b> yours.</li>
+      <li>He has <b>more</b> friends <b>than</b> me.</li>
+      <li>I spend <b>less</b> money now <b>than</b> last year.</li>
+      <li>This phone is <b>better than</b> the old model.</li>
+      <li>The food here is <b>worse than</b> at home.</li>
+      <li>The station is <b>farther than</b> I thought.</li>
+      <li>We need <b>more</b> chairs <b>than</b> tables.</li>
+      <li>This plan costs <b>less than</b> the other.</li>
+      <li>This is <b>the best</b> day of my life.</li>
+      <li>That was <b>the worst</b> film I've seen.</li>
+      <li>Which shop is <b>the farthest</b> from here?</li>
+      <li>He has <b>the most</b> points in the game.</li>
+      <li>This option costs <b>the least</b> money.</li>
+      <li>She is <b>the best</b> player on the team.</li>
+      <li>It was <b>the worst</b> storm of the year.</li>
+      <li>That village is <b>the furthest</b> on the map.</li>
+      <li>This city has <b>the most</b> people in the country.</li>
+      <li>This is <b>the least</b> expensive choice.</li>
+      <li>It's <b>the best</b> coffee in town.</li>
+      <li>That's <b>the worst</b> idea today.</li>
+      <li>This is <b>the best</b> book in the series.</li>
+      <li>Monday is <b>the worst</b> day for me.</li>
+      <li>She made <b>the most</b> effort of all.</li>
+      <li>He showed <b>the least</b> interest in the topic.</li>
+      <li>This route takes <b>the most</b> time.</li>
+      <li>That café gives <b>the best</b> service.</li>
+      <li>This is <b>the worst</b> seat in the cinema.</li>
+      <li>Our team scored <b>the most</b> goals.</li>
+      <li>This is <b>the best</b> decision for us.</li>
+      <li>That was <b>the worst</b> meal of the trip.</li>
+      <li>She has <b>the most</b> experience in the office.</li>
+      <li>This plan needs <b>the least</b> work.</li>
+      <li>He is <b>the best</b> friend I have.</li>
+      <li>It is <b>the worst</b> traffic of the week.</li>
+      <li>This shop is <b>the farthest</b> but the cheapest.</li>
+      <li>That answer got <b>the most</b> marks.</li>
+      <li>This brand uses <b>the least</b> plastic.</li>
+      <li>Today was <b>the best</b> lesson so far.</li>
+      <li>That was <b>the worst</b> joke ever.</li>
+      <li>She has <b>the most</b> patience of everyone.</li>
+      <li>This bag holds <b>the most</b> things.</li>
+      <li>He spent <b>the least</b> time studying.</li>
+      <li>This is <b>the best</b> result of the term.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>⑥ Intensifiers — make comparatives stronger or softer 💪</h3>
+    <p class="muted">Put these words <b>before</b> a comparative to show how big the difference is. Great for natural, A2+/B1 speaking.</p>
+    <table class="grm">
+      <tr><th>Big difference</th><th>Small difference</th></tr>
+      <tr><td>much / far / a lot</td><td>a little / a bit / slightly</td></tr>
+      <tr><td>considerably / significantly (B1)</td><td>somewhat (B1)</td></tr>
+    </table>
+    <ul class="clean">
+      <li>This car is <b>much better</b> than my old one.</li>
+      <li>The new café is <b>far better</b> than the old one.</li>
+      <li>Today is <b>a little colder</b> than yesterday.</li>
+      <li>This phone is <b>slightly cheaper</b> than that one.</li>
+      <li>The train is <b>a lot faster</b> than the bus.</li>
+      <li>This test was <b>significantly more difficult</b> than the last. (B1)</li>
+      <li>My room is <b>a bit bigger</b> than yours.</li>
+      <li>That bag is <b>considerably more expensive</b> than this one. (B1)</li>
+    </ul>
+    <div class="callout"><b>Speaking task.</b> Look around the room. Make 5 sentences using an intensifier + comparative about real objects (<i>"This window is much bigger than the door."</i>). Say them out loud, then record yourself in the Speaking tab.</div>
+  </div>
+
+  <div class="card no-print">
+    <h3>🧠 Quick grammar check</h3>
+    <p class="muted">Auto-checked. Each correct answer = +10 points.</p>
+    <div id="grammar-quiz"></div>
+  </div>
+</section>
+<!--END-GRAMMAR-->
+
+<!-- ===================== VOCABULARY ===================== -->
+<section class="panel" id="p-vocab">
+  <div class="card">
+    <div class="section-num">SECTION 3 · MEGA VOCABULARY BANK</div>
+    <h2>Adjective Flashcards 🃏</h2>
+    <p class="lead">Each card shows the adjective + IPA on the front. Click to flip for meaning, Turkish, forms, example, a speaking question, collocations and a common mistake. Filter by topic and shuffle for spaced retrieval.</p>
+    <div class="fc-controls">
+      <label>Topic:
+        <select id="vocab-filter" onchange="renderFlashcards()"></select>
+      </label>
+      <button class="btn small" onclick="shuffleVocab()">🔀 Shuffle</button>
+      <button class="btn small ghost" onclick="flipAll()">↺ Flip all</button>
+      <span class="chip" id="vocab-count"></span>
+    </div>
+    <div class="grid g4" id="flashcards"></div>
+  </div>
+
+  <div class="card">
+    <h3>📋 Full reference table</h3>
+    <p class="muted">Printable list — adjective, Turkish, comparative, superlative, and the most common mistake to avoid.</p>
+    <div style="overflow:auto">
+      <table class="grm" id="vocab-table"><thead>
+        <tr><th>Adjective (IPA)</th><th>Turkish</th><th>Comparative</th><th>Superlative</th><th>⚠️ Common mistake</th></tr>
+      </thead><tbody></tbody></table>
+    </div>
+  </div>
+</section>
+<!--END-VOCAB-->
+
+<!-- ===================== SPEAKING ===================== -->
+<section class="panel" id="p-speaking">
+  <div class="card">
+    <div class="section-num">SECTION 7 · SPEAKING FRAMES</div>
+    <h2>Sentence frames to sound fluent 🗣️</h2>
+    <p class="lead">Memorise these "speaking skeletons." Drop your own words into the gaps. They reduce thinking time so you speak faster.</p>
+    <div class="grid g2" id="frames-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 8 · CONTROLLED SPEAKING PRACTICE</div>
+    <h2>Question bank by topic 🎯</h2>
+    <p class="lead">Pick a topic, fire a random question, and answer using a frame + a reason. Flip a card for useful vocabulary, a sample answer and an extension question.</p>
+    <div class="fc-controls">
+      <label>Topic:
+        <select id="speak-filter" onchange="renderSpeakQs()"></select>
+      </label>
+      <button class="btn small" onclick="randomFrom('speakq')">🎲 Random question</button>
+      <span class="big-display" id="speakq-display" style="font-size:1.05rem;flex:1;min-height:auto;padding:12px">Press for a question…</span>
+    </div>
+    <div class="grid g2" id="speakq-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 9 · GUIDED SPEAKING TASKS</div>
+    <h2>Real-life "compare &amp; choose" tasks 🛒</h2>
+    <p class="lead">Compare the options, choose the best, and explain with 2–3 reasons. Perfect for pair work.</p>
+    <div class="grid g2" id="guided-grid"></div>
+  </div>
+
+  <div class="card no-print">
+    <div class="section-num">SECTION 19 · SPEED SPEAKING CHALLENGE</div>
+    <h2>Beat the clock ⏱️</h2>
+    <p class="lead">Get a topic, choose a time, and speak without stopping. Fluency first — small mistakes are fine!</p>
+    <div class="fc-controls">
+      <button class="btn small" onclick="randomFrom('speed')">🎲 New topic</button>
+      <button class="btn small ghost" onclick="startTimer(15)">15s</button>
+      <button class="btn small ghost" onclick="startTimer(30)">30s</button>
+      <button class="btn small ghost" onclick="startTimer(60)">60s</button>
+      <button class="btn small ghost" onclick="startTimer(90)">90s</button>
+      <span class="big-display" id="timer-display" style="min-width:90px;min-height:auto;padding:10px 16px;font-size:1.3rem">0</span>
+    </div>
+    <div class="big-display" id="speed-display">Press 🎲 for a speaking topic…</div>
+    <div class="rec" id="recBox">
+      <button class="btn small accent" id="recBtn">🎙️ Record</button>
+      <span class="dot"></span>
+      <audio id="recPlayback" controls style="display:none"></audio>
+      <span class="muted" id="recMsg"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 20 · COMPARATIVE STORYTELLING</div>
+    <h2>Tell a "then vs now" story 📖</h2>
+    <p class="lead">Use the template to compare your past and present. Great speaking + writing bridge.</p>
+    <div class="grid g2" id="story-grid"></div>
+    <div class="callout good"><b>Story template:</b> "A few years ago, my ___ was ___. It was <i>more/less ___ than</i> now. Today, my ___ is <i>much better / the best</i> because ___. The biggest difference is ___."</div>
+  </div>
+</section>
+<!--END-SPEAKING-->
+
+<!-- ===================== GAMES ===================== -->
+<section class="panel" id="p-games">
+  <div class="card no-print">
+    <div class="section-num">GAME ZONE · SPEAKING WHEEL + RANDOM GENERATOR</div>
+    <h2>Speaking Challenge Wheel 🎡</h2>
+    <p class="lead">Spin for a surprise prompt from every game in the course. Answer using a comparative or superlative + a reason.</p>
+    <div class="wheel-wrap">
+      <svg id="wheel" width="230" height="230" viewBox="0 0 230 230"></svg>
+      <button class="btn accent" onclick="spinWheel()">🎡 SPIN</button>
+      <div class="big-display" id="wheel-result" style="width:100%">Spin to begin!</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 13 · THIS OR THAT</div>
+    <h2>This or That? ⚡</h2>
+    <p class="lead">Choose one and justify it with a comparative/superlative + reason.</p>
+    <div class="fc-controls">
+      <button class="btn small" onclick="randomFrom('thisthat')">🎲 Random</button>
+      <span class="big-display" id="thisthat-display" style="flex:1;min-height:auto;padding:12px;font-size:1.15rem">Press the button…</span>
+    </div>
+    <div class="grid g3" id="thisthat-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 14 · WOULD YOU RATHER</div>
+    <h2>Would You Rather…? 🤔</h2>
+    <div class="fc-controls">
+      <button class="btn small" onclick="randomFrom('wyr')">🎲 Random</button>
+      <span class="big-display" id="wyr-display" style="flex:1;min-height:auto;padding:12px;font-size:1.1rem">Press the button…</span>
+    </div>
+    <div class="grid g2" id="wyr-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 15 · OPINION BATTLE CARDS</div>
+    <h2>Debate cards ⚔️</h2>
+    <p class="lead">Read the statement. Agree or disagree, justify your opinion, and compare alternatives.</p>
+    <div class="grid g2" id="debate-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 11 · FIND SOMEONE WHO</div>
+    <h2>Find Someone Who… 🚶</h2>
+    <p class="lead">Mingle and ask questions to complete the list. Write the name next to each one.</p>
+    <div class="grid g2" id="fsw-grid"></div>
+  </div>
+
+  <div class="card no-print">
+    <div class="section-num">SECTION 12 · COMPARATIVE BINGO</div>
+    <h2>Bingo generator 🎟️</h2>
+    <p class="lead">Generate a 5×5 card. Find a classmate for each square, then tap it to mark it. Five in a row = BINGO!</p>
+    <button class="btn small" onclick="makeBingo()">🎲 New bingo card</button>
+    <div class="bingo" id="bingo" style="margin-top:12px"></div>
+  </div>
+</section>
+<!--END-GAMES-->
+
+<!-- ===================== BUILDER ===================== -->
+<section class="panel" id="p-builder">
+  <div class="card no-print">
+    <div class="section-num">SECTION 16 · DRAG-AND-DROP SENTENCE BUILDER</div>
+    <h2>Build the sentence 🧩</h2>
+    <p class="lead">Drag the words into the box in the correct order. Press <b>Check</b> for instant feedback (+10 each).</p>
+    <div class="fc-controls"><button class="btn small ghost" onclick="renderBuilder()">🔄 New set of 10</button></div>
+    <div id="builder"></div>
+  </div>
+
+  <div class="card no-print">
+    <div class="section-num">SECTION 18 · FIX THE ROBOT</div>
+    <h2>Fix the Robot 🤖</h2>
+    <p class="lead">The robot makes classic A2 mistakes. Type the correct sentence and press Check. The robot explains the rule.</p>
+    <div class="fc-controls"><button class="btn small ghost" onclick="renderRobot()">🔄 New set of 10</button></div>
+    <div id="robot"></div>
+  </div>
+</section>
+<!--END-BUILDER-->
+
+<!-- ===================== READING ===================== -->
+<section class="panel" id="p-reading">
+  <div class="card">
+    <div class="section-num">SECTION 17 · COMPARATIVE DETECTIVE</div>
+    <h2>Comparative Detective 🔍</h2>
+    <p class="lead">Read each short text. Find the comparatives and superlatives — and spot the hidden mistake. Open the key to check.</p>
+    <div id="detective-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 22 · READING COMPREHENSION</div>
+    <h2>Reading texts &amp; questions 📚</h2>
+    <p class="lead">Longer texts (A2+) full of comparatives and superlatives, with mixed question types. Answers in the key.</p>
+    <div id="reading-grid"></div>
+  </div>
+</section>
+<!--END-READING-->
+
+<!-- ===================== WRITING ===================== -->
+<section class="panel" id="p-writing">
+  <div class="card">
+    <div class="section-num">SECTION 23 · WRITING WORKSHOP</div>
+    <h2>Writing tasks + model answers ✍️</h2>
+    <p class="lead">Each task gives a template, useful language and a model answer. Write 60–100 words.</p>
+    <div class="callout good"><b>Universal template:</b> Introduction (what you compare) → Paragraph 1 (first difference + comparative) → Paragraph 2 (second difference / similarity with <i>not as … as</i>) → Conclusion (your choice with a superlative: <i>"For me, X is the best because…"</i>).</div>
+    <div class="grid g2" id="writing-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 24 · REAL-LIFE PROJECTS</div>
+    <h2>Mini projects 🚀</h2>
+    <p class="lead">Each project = a comparison chart + a short presentation + a written recommendation. Work alone or in pairs.</p>
+    <div class="grid g2" id="projects-grid"></div>
+  </div>
+</section>
+<!--END-WRITING-->
+
+<!-- ===================== PET / IELTS ===================== -->
+<section class="panel" id="p-pet">
+  <div class="card">
+    <div class="section-num">SECTION 21 · PET B1 PHOTO COMPARISON</div>
+    <h2>PET-style photo tasks 🖼️</h2>
+    <p class="lead">In PET Speaking you compare two photos and say which you prefer. Use the description, target words, prompts and the model answer to practise.</p>
+    <div class="grid g2" id="pet-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-num">SECTION 26 · PET &amp; IELTS BRIDGE</div>
+    <h2>Where this grammar appears in exams 🎓</h2>
+    <div id="bridge"></div>
+  </div>
+</section>
+<!--END-PET-->
+
+<!-- ===================== MISTAKES ===================== -->
+<section class="panel" id="p-mistakes">
+  <div class="card">
+    <div class="section-num">SECTION 25 · COMMON TURKISH LEARNER MISTAKES</div>
+    <h2>Top mistakes &amp; how to beat them 🇹🇷→🇬🇧</h2>
+    <p class="lead">Turkish builds comparatives with <i>daha</i> and superlatives with <i>en</i>, and marks "than" with the ending <i>-den/-dan</i>. That causes five predictable errors. Here's how to fix each.</p>
+    <div id="mistakes-grid"></div>
+  </div>
+</section>
+<!--END-MISTAKES-->
+
+<!-- ===================== TEST ===================== -->
+<section class="panel" id="p-test">
+  <div class="card no-print">
+    <div class="section-num">SECTION 27 · FINAL REVIEW TEST</div>
+    <h2>Final mastery test ✅</h2>
+    <p class="lead">A mixed test: grammar, vocabulary, error correction and sentence building. Auto-scored with explanations. Aim for 80%+.</p>
+    <div class="fc-controls">
+      <button class="btn" onclick="gradeTest()">📊 Grade my test</button>
+      <span class="big-display" id="test-result" style="flex:1;min-height:auto;padding:12px">Answer the questions, then grade.</span>
+    </div>
+    <div id="test"></div>
+  </div>
+  <div class="card">
+    <h3>Scoring rubric</h3>
+    <table class="grm">
+      <tr><th>Score</th><th>Level</th><th>Next step</th></tr>
+      <tr><td>90–100%</td><td>Mastery — solid A2+ / ready for B1 practice</td><td>Move to intensifiers + PET photo tasks.</td></tr>
+      <tr><td>70–89%</td><td>Good A2 control</td><td>Review long adjectives + irregulars; redo Fix the Robot.</td></tr>
+      <tr><td>50–69%</td><td>Developing</td><td>Re-study spelling rules; redo flashcards daily for a week.</td></tr>
+      <tr><td>Below 50%</td><td>Foundations</td><td>Restart Grammar tab; focus on <i>-er</i> vs <i>more</i> and <i>than/the</i>.</td></tr>
+    </table>
+  </div>
+</section>
+<!--END-TEST-->
+
+<!-- ===================== HOMEWORK ===================== -->
+<section class="panel" id="p-homework">
+  <div class="card">
+    <div class="section-num">SECTION 28 · 7-DAY HOMEWORK PACK</div>
+    <h2>7-day plan 🗓️</h2>
+    <p class="lead">15–20 minutes a day. Spaced and interleaved so it sticks. Tick the self-reflection box each day.</p>
+    <div id="homework-grid"></div>
+  </div>
+  <div class="card">
+    <h3>🏅 Achievements</h3>
+    <p class="muted">Earn badges as you score points and finish activities.</p>
+    <div class="badges" id="badges"></div>
+  </div>
+</section>
+<!--END-HOMEWORK-->
+
+</div>
+
+<!-- ============ PANELS ============ -->
+<script>
+/* ============================================================
+   DATA BANKS
+   ============================================================ */
+const VOCAB = [
+/* personality */
+{w:"friendly",ipa:"/ˈfrɛndli/",tr:"arkadaş canlısı",cat:"Personality",c:"friendlier than",s:"the friendliest",ex:"Our new neighbour is friendlier than the old one.",q:"Who is the friendliest person in your family?",col:"friendly smile, friendly staff",mis:"❌ more friendly (use friendlier)"},
+{w:"kind",ipa:"/kaɪnd/",tr:"nazik",cat:"Personality",c:"kinder than",s:"the kindest",ex:"She is kinder than her brother.",q:"Who is the kindest teacher you've had?",col:"kind to animals",mis:"❌ kindlier"},
+{w:"rude",ipa:"/ruːd/",tr:"kaba",cat:"Personality",c:"ruder than",s:"the rudest",ex:"That waiter was ruder than the other one.",q:"Is it ruder to be late or to use your phone at dinner?",col:"rude comment",mis:"❌ more rude"},
+{w:"patient",ipa:"/ˈpeɪʃ(ə)nt/",tr:"sabırlı",cat:"Personality",c:"more patient than",s:"the most patient",ex:"My mother is more patient than my father.",q:"Are you more patient than your friends?",col:"patient teacher, be patient with",mis:"❌ patienter"},
+{w:"honest",ipa:"/ˈɒnɪst/",tr:"dürüst",cat:"Personality",c:"more honest than",s:"the most honest",ex:"He is more honest than most people.",q:"Who is the most honest person you know?",col:"an honest answer",mis:"❌ honester"},
+{w:"funny",ipa:"/ˈfʌni/",tr:"komik",cat:"Personality",c:"funnier than",s:"the funniest",ex:"This comedian is funnier than that one.",q:"Who is the funniest person in your class?",col:"a funny story",mis:"❌ more funny"},
+{w:"confident",ipa:"/ˈkɒnfɪd(ə)nt/",tr:"özgüvenli",cat:"Personality",c:"more confident than",s:"the most confident",ex:"She is more confident than last year.",q:"When do you feel the most confident?",col:"feel confident, confident speaker",mis:"❌ confidenter"},
+{w:"shy",ipa:"/ʃaɪ/",tr:"utangaç",cat:"Personality",c:"shyer than",s:"the shyest",ex:"I am shyer than my sister.",q:"Were you shyer as a child?",col:"a shy smile",mis:"❌ more shy"},
+{w:"lazy",ipa:"/ˈleɪzi/",tr:"tembel",cat:"Personality",c:"lazier than",s:"the laziest",ex:"My cat is lazier than my dog.",q:"What is the laziest thing you do at weekends?",col:"a lazy Sunday",mis:"❌ more lazy"},
+{w:"hard-working",ipa:"/ˌhɑːdˈwɜːkɪŋ/",tr:"çalışkan",cat:"Personality",c:"more hard-working than",s:"the most hard-working",ex:"He is more hard-working than me.",q:"Who is the most hard-working student you know?",col:"a hard-working team",mis:"❌ hard-workinger"},
+{w:"ambitious",ipa:"/æmˈbɪʃəs/",tr:"hırslı",cat:"Personality",c:"more ambitious than",s:"the most ambitious",ex:"She is more ambitious than her colleagues.",q:"Are you more ambitious now than before?",col:"an ambitious plan",mis:"❌ ambitiouser"},
+{w:"organized",ipa:"/ˈɔːɡənaɪzd/",tr:"düzenli",cat:"Personality",c:"more organized than",s:"the most organized",ex:"My desk is more organized than yours.",q:"Who is the most organized person at home?",col:"well organized",mis:"❌ organizeder"},
+{w:"sociable",ipa:"/ˈsəʊʃəb(ə)l/",tr:"sosyal",cat:"Personality",c:"more sociable than",s:"the most sociable",ex:"He is more sociable than his twin.",q:"Are you more sociable online or in person?",col:"a sociable person",mis:"❌ sociabler"},
+{w:"serious",ipa:"/ˈsɪərɪəs/",tr:"ciddi",cat:"Personality",c:"more serious than",s:"the most serious",ex:"This film is more serious than I expected.",q:"Who is the most serious person in your family?",col:"a serious problem",mis:"❌ seriouser"},
+{w:"creative",ipa:"/kriˈeɪtɪv/",tr:"yaratıcı",cat:"Personality",c:"more creative than",s:"the most creative",ex:"Her ideas are more creative than mine.",q:"What is the most creative thing you've made?",col:"a creative idea",mis:"❌ creativer"},
+{w:"mature",ipa:"/məˈtʃʊə/",tr:"olgun",cat:"Personality",c:"more mature than",s:"the most mature",ex:"He is more mature than his age.",q:"Are you more mature than two years ago?",col:"a mature attitude",mis:"❌ maturer (rare)"},
+/* appearance */
+{w:"beautiful",ipa:"/ˈbjuːtɪfʊl/",tr:"güzel",cat:"Appearance",c:"more beautiful than",s:"the most beautiful",ex:"This beach is more beautiful than that one.",q:"What is the most beautiful place in your country?",col:"a beautiful view",mis:"❌ beautifuler / more beautifuller"},
+{w:"handsome",ipa:"/ˈhæns(ə)m/",tr:"yakışıklı",cat:"Appearance",c:"more handsome than",s:"the most handsome",ex:"The actor looks more handsome in real life.",q:"Who is the most handsome actor?",col:"a handsome man",mis:"❌ handsomer (rare)"},
+{w:"attractive",ipa:"/əˈtraktɪv/",tr:"çekici",cat:"Appearance",c:"more attractive than",s:"the most attractive",ex:"This design is more attractive than the old one.",q:"What makes a city more attractive to tourists?",col:"an attractive offer",mis:"❌ attractiver"},
+{w:"ugly",ipa:"/ˈʌɡli/",tr:"çirkin",cat:"Appearance",c:"uglier than",s:"the ugliest",ex:"This building is uglier than the others.",q:"What is the ugliest piece of clothing you own?",col:"an ugly sweater",mis:"❌ more ugly"},
+{w:"fashionable",ipa:"/ˈfaʃ(ə)nəb(ə)l/",tr:"modaya uygun",cat:"Appearance",c:"more fashionable than",s:"the most fashionable",ex:"These shoes are more fashionable than mine.",q:"Who is the most fashionable person you follow?",col:"fashionable clothes",mis:"❌ fashionabler"},
+{w:"stylish",ipa:"/ˈstaɪlɪʃ/",tr:"şık",cat:"Appearance",c:"more stylish than",s:"the most stylish",ex:"Her bag is more stylish than mine.",q:"Which city is the most stylish?",col:"a stylish jacket",mis:"❌ stylisher"},
+{w:"tall",ipa:"/tɔːl/",tr:"uzun (boylu)",cat:"Appearance",c:"taller than",s:"the tallest",ex:"He is taller than his father.",q:"Who is the tallest person in your family?",col:"a tall building",mis:"❌ more tall"},
+{w:"short",ipa:"/ʃɔːt/",tr:"kısa",cat:"Appearance",c:"shorter than",s:"the shortest",ex:"This route is shorter than that one.",q:"Which is shorter, your morning or evening routine?",col:"a short break",mis:"❌ more short"},
+{w:"thin",ipa:"/θɪn/",tr:"ince",cat:"Appearance",c:"thinner than",s:"the thinnest",ex:"This phone is thinner than the old model.",q:"Which is the thinnest laptop you've seen?",col:"a thin slice",mis:"❌ thiner (double the n)"},
+{w:"strong",ipa:"/strɒŋ/",tr:"güçlü",cat:"Appearance",c:"stronger than",s:"the strongest",ex:"This coffee is stronger than tea.",q:"Who is the strongest person you know?",col:"a strong smell",mis:"❌ more strong"},
+{w:"weak",ipa:"/wiːk/",tr:"zayıf",cat:"Appearance",c:"weaker than",s:"the weakest",ex:"My wifi is weaker than at home.",q:"What is your weakest subject at school?",col:"a weak signal",mis:"❌ more weak"},
+{w:"young",ipa:"/jʌŋ/",tr:"genç",cat:"Appearance",c:"younger than",s:"the youngest",ex:"She is younger than me.",q:"Who is the youngest in your family?",col:"a young child",mis:"❌ more young"},
+/* education */
+{w:"easy",ipa:"/ˈiːzi/",tr:"kolay",cat:"Education",c:"easier than",s:"the easiest",ex:"This task is easier than the last one.",q:"What is the easiest subject for you?",col:"an easy question",mis:"❌ more easy"},
+{w:"difficult",ipa:"/ˈdɪfɪk(ə)lt/",tr:"zor",cat:"Education",c:"more difficult than",s:"the most difficult",ex:"Physics is more difficult than biology for me.",q:"What is the most difficult thing about English?",col:"a difficult choice",mis:"❌ difficulter"},
+{w:"challenging",ipa:"/ˈtʃalɪn(d)ʒɪŋ/",tr:"zorlayıcı",cat:"Education",c:"more challenging than",s:"the most challenging",ex:"This course is more challenging than I thought.",q:"What was the most challenging exam you took?",col:"a challenging task",mis:"❌ challeng(ing)er"},
+{w:"complicated",ipa:"/ˈkɒmplɪkeɪtɪd/",tr:"karmaşık",cat:"Education",c:"more complicated than",s:"the most complicated",ex:"This rule is more complicated than that one.",q:"What is the most complicated machine you can use?",col:"a complicated process",mis:"❌ complicateder"},
+{w:"simple",ipa:"/ˈsɪmp(ə)l/",tr:"basit",cat:"Education",c:"simpler than",s:"the simplest",ex:"This explanation is simpler than the book's.",q:"What's the simplest way to learn new words?",col:"a simple plan",mis:"✅ simpler OR more simple both OK"},
+{w:"practical",ipa:"/ˈpraktɪk(ə)l/",tr:"pratik",cat:"Education",c:"more practical than",s:"the most practical",ex:"This skill is more practical than that theory.",q:"Which is more practical: maths or art?",col:"a practical solution",mis:"❌ practicaler"},
+{w:"effective",ipa:"/ɪˈfɛktɪv/",tr:"etkili",cat:"Education",c:"more effective than",s:"the most effective",ex:"Flashcards are more effective than re-reading.",q:"What's the most effective way to study?",col:"an effective method",mis:"❌ effectiver"},
+{w:"helpful",ipa:"/ˈhɛlpfʊl/",tr:"yardımcı",cat:"Education",c:"more helpful than",s:"the most helpful",ex:"This app is more helpful than my dictionary.",q:"Who is the most helpful person at your school?",col:"a helpful tip",mis:"❌ helpfuler"},
+{w:"valuable",ipa:"/ˈvaljʊb(ə)l/",tr:"değerli",cat:"Education",c:"more valuable than",s:"the most valuable",ex:"Experience is more valuable than money here.",q:"What is the most valuable lesson you've learned?",col:"valuable advice",mis:"❌ valuabler"},
+{w:"boring",ipa:"/ˈbɔːrɪŋ/",tr:"sıkıcı",cat:"Education",c:"more boring than",s:"the most boring",ex:"This lecture is more boring than the last.",q:"What is the most boring task at home?",col:"a boring film",mis:"❌ boringer"},
+/* technology */
+{w:"fast",ipa:"/fɑːst/",tr:"hızlı",cat:"Technology",c:"faster than",s:"the fastest",ex:"This laptop is faster than my phone.",q:"What is the fastest way to travel in your city?",col:"a fast connection",mis:"❌ more fast"},
+{w:"slow",ipa:"/sləʊ/",tr:"yavaş",cat:"Technology",c:"slower than",s:"the slowest",ex:"My old PC is slower than this one.",q:"What is the slowest part of your day?",col:"a slow internet",mis:"❌ more slow"},
+{w:"modern",ipa:"/ˈmɒd(ə)n/",tr:"modern",cat:"Technology",c:"more modern than",s:"the most modern",ex:"This office is more modern than the old one.",q:"What is the most modern building in your town?",col:"modern design",mis:"❌ moderner"},
+{w:"old-fashioned",ipa:"/ˌəʊldˈfaʃ(ə)nd/",tr:"eski moda",cat:"Technology",c:"more old-fashioned than",s:"the most old-fashioned",ex:"My phone is more old-fashioned than yours.",q:"What is more old-fashioned: letters or phone calls?",col:"old-fashioned style",mis:"❌ old-fashioneder"},
+{w:"advanced",ipa:"/ədˈvɑːnst/",tr:"gelişmiş",cat:"Technology",c:"more advanced than",s:"the most advanced",ex:"This camera is more advanced than mine.",q:"What is the most advanced gadget you own?",col:"advanced technology",mis:"❌ advanceder"},
+{w:"powerful",ipa:"/ˈpaʊəfʊl/",tr:"güçlü",cat:"Technology",c:"more powerful than",s:"the most powerful",ex:"This engine is more powerful than that one.",q:"What is the most powerful computer you've used?",col:"a powerful tool",mis:"❌ powerfuler"},
+{w:"efficient",ipa:"/ɪˈfɪʃ(ə)nt/",tr:"verimli",cat:"Technology",c:"more efficient than",s:"the most efficient",ex:"Trains are more efficient than cars here.",q:"What is the most efficient way to do homework?",col:"energy efficient",mis:"❌ efficienter"},
+{w:"portable",ipa:"/ˈpɔːtəb(ə)l/",tr:"taşınabilir",cat:"Technology",c:"more portable than",s:"the most portable",ex:"A tablet is more portable than a desktop.",q:"What is the most portable device you have?",col:"a portable charger",mis:"❌ portabler"},
+{w:"reliable",ipa:"/rɪˈlaɪəb(ə)l/",tr:"güvenilir",cat:"Technology",c:"more reliable than",s:"the most reliable",ex:"This brand is more reliable than that one.",q:"Which is the most reliable phone brand?",col:"a reliable source",mis:"❌ reliabler"},
+{w:"smart",ipa:"/smɑːt/",tr:"akıllı",cat:"Technology",c:"smarter than",s:"the smartest",ex:"This watch is smarter than my old one.",q:"What is the smartest device in your home?",col:"a smart phone",mis:"❌ more smart"},
+/* food */
+{w:"healthy",ipa:"/ˈhɛlθi/",tr:"sağlıklı",cat:"Food",c:"healthier than",s:"the healthiest",ex:"Fruit is healthier than chocolate.",q:"What is the healthiest food you eat?",col:"a healthy diet",mis:"❌ more healthy"},
+{w:"unhealthy",ipa:"/ʌnˈhɛlθi/",tr:"sağlıksız",cat:"Food",c:"unhealthier than",s:"the unhealthiest",ex:"Fast food is unhealthier than home cooking.",q:"What is the unhealthiest snack you love?",col:"unhealthy habits",mis:"✅ more unhealthy also OK"},
+{w:"sweet",ipa:"/swiːt/",tr:"tatlı",cat:"Food",c:"sweeter than",s:"the sweetest",ex:"This cake is sweeter than that one.",q:"What is the sweetest fruit you know?",col:"a sweet taste",mis:"❌ more sweet"},
+{w:"spicy",ipa:"/ˈspaɪsi/",tr:"acılı",cat:"Food",c:"spicier than",s:"the spiciest",ex:"This curry is spicier than the soup.",q:"What is the spiciest food you've tried?",col:"spicy food",mis:"❌ more spicy"},
+{w:"fresh",ipa:"/frɛʃ/",tr:"taze",cat:"Food",c:"fresher than",s:"the freshest",ex:"This bread is fresher than yesterday's.",q:"Where do you buy the freshest vegetables?",col:"fresh air, fresh fruit",mis:"❌ more fresh"},
+{w:"delicious",ipa:"/dɪˈlɪʃəs/",tr:"lezzetli",cat:"Food",c:"more delicious than",s:"the most delicious",ex:"This pizza is more delicious than the other.",q:"What is the most delicious meal you can cook?",col:"a delicious meal",mis:"❌ deliciouser"},
+{w:"cheap",ipa:"/tʃiːp/",tr:"ucuz",cat:"Food",c:"cheaper than",s:"the cheapest",ex:"This café is cheaper than the restaurant.",q:"Where is the cheapest place to eat near you?",col:"a cheap deal",mis:"❌ more cheap"},
+{w:"expensive",ipa:"/ɪkˈspɛnsɪv/",tr:"pahalı",cat:"Food",c:"more expensive than",s:"the most expensive",ex:"Steak is more expensive than chicken.",q:"What is the most expensive food in your country?",col:"an expensive restaurant",mis:"❌ expensiver"},
+{w:"nutritious",ipa:"/njuːˈtrɪʃəs/",tr:"besleyici",cat:"Food",c:"more nutritious than",s:"the most nutritious",ex:"Nuts are more nutritious than chips.",q:"What is the most nutritious breakfast?",col:"a nutritious meal",mis:"❌ nutritiouser"},
+{w:"filling",ipa:"/ˈfɪlɪŋ/",tr:"doyurucu",cat:"Food",c:"more filling than",s:"the most filling",ex:"Rice is more filling than salad.",q:"What is the most filling meal for you?",col:"a filling breakfast",mis:"❌ fillinger"},
+/* travel */
+{w:"crowded",ipa:"/ˈkraʊdɪd/",tr:"kalabalık",cat:"Travel",c:"more crowded than",s:"the most crowded",ex:"The beach is more crowded than the park.",q:"What is the most crowded place in your city?",col:"a crowded bus",mis:"❌ crowdeder"},
+{w:"peaceful",ipa:"/ˈpiːsfʊl/",tr:"huzurlu",cat:"Travel",c:"more peaceful than",s:"the most peaceful",ex:"The countryside is more peaceful than the city.",q:"Where is the most peaceful place you've been?",col:"a peaceful evening",mis:"❌ peacefuler"},
+{w:"historic",ipa:"/hɪˈstɒrɪk/",tr:"tarihi",cat:"Travel",c:"more historic than",s:"the most historic",ex:"This town is more historic than that one.",q:"What is the most historic city in your country?",col:"a historic site",mis:"❌ historicer"},
+{w:"famous",ipa:"/ˈfeɪməs/",tr:"ünlü",cat:"Travel",c:"more famous than",s:"the most famous",ex:"This museum is more famous than that gallery.",q:"What is the most famous landmark near you?",col:"a famous singer",mis:"❌ famouser"},
+{w:"safe",ipa:"/seɪf/",tr:"güvenli",cat:"Travel",c:"safer than",s:"the safest",ex:"This neighbourhood is safer than the centre.",q:"What is the safest way to travel at night?",col:"a safe area",mis:"❌ more safe"},
+{w:"dangerous",ipa:"/ˈdeɪn(d)ʒərəs/",tr:"tehlikeli",cat:"Travel",c:"more dangerous than",s:"the most dangerous",ex:"This road is more dangerous than that one.",q:"What is the most dangerous sport?",col:"a dangerous road",mis:"❌ dangerouser"},
+{w:"comfortable",ipa:"/ˈkʌmf(ə)təb(ə)l/",tr:"rahat",cat:"Travel",c:"more comfortable than",s:"the most comfortable",ex:"This seat is more comfortable than that one.",q:"What is the most comfortable way to travel?",col:"a comfortable chair",mis:"❌ comfortabler"},
+{w:"exciting",ipa:"/ɪkˈsaɪtɪŋ/",tr:"heyecan verici",cat:"Travel",c:"more exciting than",s:"the most exciting",ex:"This trip is more exciting than the last.",q:"What is the most exciting place you've visited?",col:"an exciting match",mis:"❌ excitinger"},
+{w:"relaxing",ipa:"/rɪˈlaksɪŋ/",tr:"rahatlatıcı",cat:"Travel",c:"more relaxing than",s:"the most relaxing",ex:"The spa is more relaxing than the gym.",q:"What is the most relaxing activity for you?",col:"a relaxing holiday",mis:"❌ relaxinger"},
+{w:"remote",ipa:"/rɪˈməʊt/",tr:"uzak/ücra",cat:"Travel",c:"more remote than",s:"the most remote",ex:"This village is more remote than the town.",q:"What is the most remote place you'd visit?",col:"a remote area",mis:"❌ remoter (rare)"},
+/* business */
+{w:"successful",ipa:"/səkˈsɛsfʊl/",tr:"başarılı",cat:"Business",c:"more successful than",s:"the most successful",ex:"This shop is more successful than that one.",q:"Who is the most successful person you admire?",col:"a successful business",mis:"❌ successfuler"},
+{w:"profitable",ipa:"/ˈprɒfɪtəb(ə)l/",tr:"kârlı",cat:"Business",c:"more profitable than",s:"the most profitable",ex:"Online sales are more profitable than the store.",q:"What is the most profitable business idea you've heard?",col:"a profitable deal",mis:"❌ profitabler"},
+{w:"productive",ipa:"/prəˈdʌktɪv/",tr:"üretken",cat:"Business",c:"more productive than",s:"the most productive",ex:"Mornings are more productive than evenings for me.",q:"What time of day are you the most productive?",col:"a productive meeting",mis:"❌ productiver"},
+{w:"competitive",ipa:"/kəmˈpɛtɪtɪv/",tr:"rekabetçi",cat:"Business",c:"more competitive than",s:"the most competitive",ex:"This market is more competitive than before.",q:"What is the most competitive job in your country?",col:"a competitive price",mis:"❌ competitiver"},
+{w:"professional",ipa:"/prəˈfɛʃ(ə)n(ə)l/",tr:"profesyonel",cat:"Business",c:"more professional than",s:"the most professional",ex:"Her email is more professional than mine.",q:"What makes a website look the most professional?",col:"a professional attitude",mis:"❌ professionaler"},
+{w:"valuable",ipa:"/ˈvaljʊb(ə)l/",tr:"değerli",cat:"Business",c:"more valuable than",s:"the most valuable",ex:"This skill is more valuable than that one.",q:"What is the most valuable thing you own?",col:"a valuable lesson",mis:"❌ valuabler"},
+{w:"reliable",ipa:"/rɪˈlaɪəb(ə)l/",tr:"güvenilir",cat:"Business",c:"more reliable than",s:"the most reliable",ex:"This supplier is more reliable than the other.",q:"Who is the most reliable person on your team?",col:"a reliable partner",mis:"❌ reliabler"},
+/* emotions */
+{w:"happy",ipa:"/ˈhapi/",tr:"mutlu",cat:"Emotions",c:"happier than",s:"the happiest",ex:"I am happier than last month.",q:"What was the happiest day of your year?",col:"a happy memory",mis:"❌ more happy"},
+{w:"sad",ipa:"/sad/",tr:"üzgün",cat:"Emotions",c:"sadder than",s:"the saddest",ex:"This song is sadder than that one.",q:"What is the saddest film you've seen?",col:"a sad story",mis:"❌ sader (double the d)"},
+{w:"excited",ipa:"/ɪkˈsaɪtɪd/",tr:"heyecanlı",cat:"Emotions",c:"more excited than",s:"the most excited",ex:"I'm more excited than nervous about the trip.",q:"What are you the most excited about this year?",col:"excited about",mis:"❌ exciteder"},
+{w:"nervous",ipa:"/ˈnɜːvəs/",tr:"gergin",cat:"Emotions",c:"more nervous than",s:"the most nervous",ex:"I'm more nervous before exams than games.",q:"When do you feel the most nervous?",col:"nervous about",mis:"❌ nervouser"},
+{w:"relaxed",ipa:"/rɪˈlakst/",tr:"rahat",cat:"Emotions",c:"more relaxed than",s:"the most relaxed",ex:"I feel more relaxed at the weekend.",q:"Where do you feel the most relaxed?",col:"a relaxed mood",mis:"❌ relaxeder"},
+{w:"worried",ipa:"/ˈwʌrid/",tr:"endişeli",cat:"Emotions",c:"more worried than",s:"the most worried",ex:"She is more worried than me about the test.",q:"What do people worry about the most?",col:"worried about",mis:"❌ worrieder"},
+{w:"motivated",ipa:"/ˈməʊtɪveɪtɪd/",tr:"motive",cat:"Emotions",c:"more motivated than",s:"the most motivated",ex:"I'm more motivated in the morning.",q:"What makes you the most motivated to study?",col:"highly motivated",mis:"❌ motivateder"},
+{w:"satisfied",ipa:"/ˈsatɪsfaɪd/",tr:"memnun",cat:"Emotions",c:"more satisfied than",s:"the most satisfied",ex:"I'm more satisfied with this result.",q:"What were you the most satisfied with this week?",col:"satisfied with",mis:"❌ satisfieder"},
+{w:"disappointed",ipa:"/ˌdɪsəˈpɔɪntɪd/",tr:"hayal kırıklığına uğramış",cat:"Emotions",c:"more disappointed than",s:"the most disappointed",ex:"I'm more disappointed than angry.",q:"What is the most disappointed you've felt about a film?",col:"disappointed in",mis:"❌ disappointeder"}
+];
+
+const WARMUPS = [
+{q:"Which is better: summer or winter?",f:"Why? Which has better food?",e:"Which is the best season for a holiday?",s:"For me, summer is better than winter because the days are longer and warmer.",v:"warmer, longer days, sunnier, more relaxing"},
+{q:"Which is more exciting: football or basketball?",f:"Which is faster?",e:"Which is the most popular sport in your country?",s:"I think football is more exciting than basketball because the goals are more dramatic.",v:"faster, more exciting, more popular, the best"},
+{q:"Which is healthier: fruit or chocolate?",f:"Which is sweeter?",e:"What is the healthiest snack you eat?",s:"Fruit is healthier than chocolate, but chocolate is more delicious!",v:"healthier, sweeter, more nutritious"},
+{q:"Which city is more beautiful: Istanbul or Paris?",f:"Which is more crowded?",e:"What is the most beautiful city you've seen?",s:"Istanbul is more beautiful than Paris for me because it has two continents.",v:"more beautiful, more historic, more crowded"},
+{q:"Which is the best holiday destination: beach or mountains?",f:"Which is more relaxing?",e:"Where is the most relaxing place to go?",s:"The beach is the best destination for me because it's more relaxing than the mountains.",v:"more relaxing, more exciting, the best"},
+{q:"Which is more useful: a phone or a laptop?",f:"Which is more portable?",e:"What is the most useful gadget you own?",s:"A phone is more useful than a laptop because it's more portable.",v:"more portable, more powerful, more useful"},
+{q:"Which is more fun: books or films?",f:"Which is more relaxing?",e:"What is the best book or film you know?",s:"Films are more fun than books for me, but books are more relaxing.",v:"more fun, more exciting, more relaxing"},
+{q:"Which is cheaper: cooking at home or eating out?",f:"Which is healthier?",e:"Where is the cheapest place to eat near you?",s:"Cooking at home is cheaper and healthier than eating out.",v:"cheaper, healthier, more expensive"},
+{q:"Which is faster: a bike or a bus?",f:"Which is greener?",e:"What is the fastest way to travel in your city?",s:"In traffic, a bike is often faster than a bus.",v:"faster, slower, more convenient"},
+{q:"Which is better: cats or dogs?",f:"Which is friendlier?",e:"Which is the best pet for a small flat?",s:"Dogs are friendlier than cats, but cats are easier to look after.",v:"friendlier, easier, more independent"},
+{q:"Which is more important: money or free time?",f:"Which makes people happier?",e:"What is the most important thing for a happy life?",s:"Free time is more important than money for me because it makes me happier.",v:"more important, happier, more valuable"},
+{q:"Which is more difficult: speaking or writing English?",f:"Which is more useful?",e:"What is the most difficult part of English for you?",s:"Speaking is more difficult than writing because it's faster.",v:"more difficult, more useful, harder"},
+{q:"Which is more interesting: history or science?",f:"Which is more practical?",e:"What is the most interesting subject at school?",s:"Science is more interesting than history for me, but history is easier.",v:"more interesting, more practical, easier"},
+{q:"Which is more comfortable: a car or a train?",f:"Which is more expensive?",e:"What is the most comfortable trip you've taken?",s:"A train is more comfortable than a car because you can walk around.",v:"more comfortable, more expensive, faster"},
+{q:"Which is more popular: Instagram or YouTube?",f:"Which is more useful?",e:"Which app is the most popular with your friends?",s:"YouTube is more popular than Instagram in my group because it's more useful for learning.",v:"more popular, more useful, more fun"},
+{q:"Which is better: shopping online or in a shop?",f:"Which is cheaper?",e:"What is the best way to buy clothes?",s:"Online shopping is more convenient, but shops are better for clothes.",v:"more convenient, cheaper, easier"},
+{q:"Which is more relaxing: music or sport?",f:"Which is healthier?",e:"What is the most relaxing thing you do?",s:"Music is more relaxing than sport, but sport is healthier.",v:"more relaxing, healthier, more fun"},
+{q:"Which is bigger: your hometown or this city?",f:"Which is busier?",e:"Which is the biggest city you've visited?",s:"This city is bigger and busier than my hometown.",v:"bigger, busier, more crowded"},
+{q:"Which is more delicious: pizza or burgers?",f:"Which is unhealthier?",e:"What is the most delicious fast food?",s:"Pizza is more delicious than burgers, but both are unhealthy!",v:"more delicious, unhealthier, cheaper"},
+{q:"Which is more tiring: a school day or a weekend?",f:"Which is more fun?",e:"What is the most tiring day of your week?",s:"A school day is more tiring than a weekend because I wake up earlier.",v:"more tiring, busier, earlier"},
+{q:"Which is more useful: English or maths?",f:"Which is harder?",e:"What is the most useful subject for the future?",s:"English is more useful than maths for travel, but maths is harder.",v:"more useful, harder, more practical"},
+{q:"Which is colder: the north or the south of your country?",f:"Which is more beautiful?",e:"Where is the coldest place you've been?",s:"The north is colder than the south, but the south is sunnier.",v:"colder, sunnier, warmer"},
+{q:"Which is more boring: cleaning or studying?",f:"Which is more useful?",e:"What is the most boring job at home?",s:"Cleaning is more boring than studying for me, but it's quicker.",v:"more boring, quicker, more useful"},
+{q:"Which is louder: a city or a village?",f:"Which is safer?",e:"Where is the quietest place you know?",s:"A city is louder and busier than a village, but a village is quieter.",v:"louder, quieter, busier"},
+{q:"Which is better: tea or coffee?",f:"Which is stronger?",e:"What is the best drink in the morning?",s:"Coffee is stronger than tea, so it's better in the morning for me.",v:"stronger, sweeter, healthier"},
+{q:"Which is more fashionable: trainers or boots?",f:"Which is more comfortable?",e:"What is the most fashionable thing you own?",s:"Trainers are more comfortable, but boots are more fashionable in winter.",v:"more fashionable, more comfortable, warmer"},
+{q:"Which is more exciting: a city holiday or a beach holiday?",f:"Which is more relaxing?",e:"What is the most exciting holiday you've had?",s:"A city holiday is more exciting, but a beach holiday is more relaxing.",v:"more exciting, more relaxing, busier"},
+{q:"Which is more difficult: getting up early or going to bed early?",f:"Which is healthier?",e:"What is the hardest habit to change?",s:"Getting up early is more difficult than going to bed early for me.",v:"more difficult, harder, healthier"},
+{q:"Which is more important: friends or family?",f:"Which do you see more often?",e:"Who is the most important person in your life?",s:"Both are important, but family is more important for me.",v:"more important, closer, more valuable"},
+{q:"Which is the best invention: the internet, the wheel, or electricity?",f:"Which is the most useful today?",e:"What is the most useful invention of the last 50 years?",s:"The internet is the most useful invention for me because it connects everyone.",v:"the most useful, the most important, the best"}
+];
+
+const FRAMES = [
+"I think ___ is better than ___ because ___.",
+"In my opinion, ___ is more useful than ___.",
+"I believe ___ is the best ___ because ___.",
+"For me, ___ is the most interesting ___.",
+"The biggest advantage of ___ is ___.",
+"The main difference is that ___ is ___er than ___.",
+"___ is much more ___ than ___.",
+"I'd say ___ is a bit ___er than ___.",
+"Personally, I prefer ___ because it's ___er.",
+"___ is not as ___ as ___.",
+"One reason is that ___ is more ___ than ___.",
+"Compared to ___, ___ is far ___er.",
+"If you ask me, ___ is the most ___ of all.",
+"The good thing about ___ is that it's ___er than ___.",
+"On the other hand, ___ is more ___ than ___.",
+"To be honest, ___ is the worst ___ because ___.",
+"I would choose ___ because it's more ___ than ___.",
+"The best thing about ___ is that it's the ___est.",
+"They are similar, but ___ is slightly ___er.",
+"What makes ___ better is that it's more ___.",
+"___ and ___ are both good, but ___ is the best.",
+"The most important difference is ___.",
+"I'm sure ___ is more ___ than ___.",
+"From my experience, ___ is ___er than ___.",
+"Actually, ___ is the least ___ option.",
+"That's why I think ___ is the most ___.",
+"It depends, but usually ___ is more ___ than ___.",
+"My favourite is ___ because it's the ___est.",
+"Another advantage is that ___ is cheaper than ___.",
+"In general, ___ is more ___ and more ___ than ___."
+];
+
+const SPEAKQS = [
+{t:"Food",q:"Which is healthier: a salad or a sandwich?",v:"healthier, fresher, more filling",s:"A salad is healthier than a sandwich, but a sandwich is more filling.",e:"What's the healthiest meal you cook?"},
+{t:"Food",q:"Which is the most delicious dessert you know?",v:"the most delicious, sweeter, the best",s:"Baklava is the most delicious dessert for me because it's sweeter than cake.",e:"Is it more expensive than other desserts?"},
+{t:"Food",q:"Which is cheaper: street food or a restaurant?",v:"cheaper, faster, more expensive",s:"Street food is cheaper and faster than a restaurant.",e:"Which is the best place to eat in your town?"},
+{t:"Travel",q:"Which is more relaxing: the beach or the mountains?",v:"more relaxing, more peaceful, more exciting",s:"The beach is more relaxing, but the mountains are more peaceful.",e:"Where is the most beautiful place you've visited?"},
+{t:"Travel",q:"Which is more comfortable: a plane or a train?",v:"more comfortable, faster, more expensive",s:"A plane is faster, but a train is more comfortable for me.",e:"Which is the best way to travel long distances?"},
+{t:"Travel",q:"Which city is the most exciting in your country?",v:"the most exciting, busier, more crowded",s:"Istanbul is the most exciting city in my country because it's busier than the others.",e:"Is it more crowded than your hometown?"},
+{t:"Sports",q:"Which is more difficult: swimming or running?",v:"more difficult, more tiring, healthier",s:"Swimming is more difficult than running for me, but it's healthier.",e:"Which is the best sport for fitness?"},
+{t:"Sports",q:"Who is the best football player in the world?",v:"the best, faster, more skilful",s:"For me, he is the best player because he's faster and more skilful than the others.",e:"Is he more famous than other players?"},
+{t:"Sports",q:"Which is more exciting to watch: tennis or basketball?",v:"more exciting, faster, more popular",s:"Basketball is more exciting to watch because it's faster than tennis.",e:"Which is more popular in your country?"},
+{t:"Technology",q:"Which is more useful: a smartphone or a tablet?",v:"more useful, more portable, more powerful",s:"A smartphone is more useful and more portable than a tablet.",e:"Which is the most expensive gadget you own?"},
+{t:"Technology",q:"Which phone brand is the most reliable?",v:"the most reliable, more advanced, more popular",s:"For me, this brand is the most reliable because it's more advanced.",e:"Is it more expensive than the others?"},
+{t:"Technology",q:"Which is faster: your home internet or your mobile data?",v:"faster, slower, more reliable",s:"My home internet is faster and more reliable than my mobile data.",e:"Which is the slowest part of your day online?"},
+{t:"Hobbies",q:"Which is more relaxing: reading or gaming?",v:"more relaxing, more exciting, more fun",s:"Reading is more relaxing, but gaming is more exciting.",e:"What's the most fun hobby you have?"},
+{t:"Hobbies",q:"Which is more creative: drawing or photography?",v:"more creative, easier, more modern",s:"Drawing is more creative, but photography is easier and more modern.",e:"What's the most creative thing you've made?"},
+{t:"School",q:"Which subject is the most difficult for you?",v:"the most difficult, harder, more boring",s:"Maths is the most difficult subject for me because it's harder than the others.",e:"Which is the easiest subject?"},
+{t:"School",q:"Which is better: online learning or classroom learning?",v:"more convenient, more effective, more social",s:"Classroom learning is more effective for me, but online learning is more convenient.",e:"Which helps you speak more?"},
+{t:"School",q:"Who is the most helpful teacher you've had?",v:"the most helpful, kinder, more patient",s:"My English teacher was the most helpful because she was more patient than the others.",e:"Was she stricter or friendlier than other teachers?"},
+{t:"Family",q:"Who is the funniest person in your family?",v:"the funniest, friendlier, louder",s:"My uncle is the funniest person in my family because he tells the best jokes.",e:"Who is the most serious?"},
+{t:"Family",q:"Who is more patient: you or your best friend?",v:"more patient, calmer, kinder",s:"My best friend is more patient than me.",e:"Who is the most organized of your friends?"},
+{t:"Shopping",q:"Which is better: shopping online or in shops?",v:"more convenient, cheaper, faster",s:"Shopping online is more convenient and often cheaper than shops.",e:"Where do you find the best deals?"},
+{t:"Shopping",q:"Which shop has the cheapest prices in your town?",v:"the cheapest, more expensive, the best",s:"The market has the cheapest prices, cheaper than the supermarket.",e:"Which has the best quality?"},
+{t:"Social media",q:"Which app is the most popular with your friends?",v:"the most popular, more useful, more fun",s:"TikTok is the most popular app with my friends because it's more fun.",e:"Which is the most useful for studying?"},
+{t:"Social media",q:"Is social media better or worse than 10 years ago?",v:"better, worse, more addictive",s:"Social media is more useful but also more addictive than 10 years ago.",e:"Which platform is the best for news?"},
+{t:"Careers",q:"Which job is more stressful: a teacher or a doctor?",v:"more stressful, harder, more important",s:"A doctor's job is more stressful than a teacher's, but both are important.",e:"Which is the best-paid job in your country?"},
+{t:"Careers",q:"Which is more important in a job: money or happiness?",v:"more important, more valuable, better",s:"Happiness is more important than money for me in a job.",e:"What is the most interesting job you can imagine?"},
+{t:"Transportation",q:"Which is greener: a bike or a car?",v:"greener, cleaner, slower",s:"A bike is greener and cleaner than a car, but slower.",e:"Which is the best transport for your city?"},
+{t:"Transportation",q:"Which is the most crowded transport in your city?",v:"the most crowded, busier, slower",s:"The metro is the most crowded transport in my city at rush hour.",e:"Which is the most comfortable?"},
+{t:"Daily life",q:"Which is busier for you: mornings or evenings?",v:"busier, more tiring, more relaxing",s:"Mornings are busier and more tiring than evenings for me.",e:"Which is the most relaxing part of your day?"},
+{t:"Daily life",q:"Which is better: waking up early or sleeping late?",v:"healthier, harder, more productive",s:"Waking up early is healthier and more productive, but harder!",e:"Which makes you happier?"},
+{t:"Daily life",q:"Which season is the best where you live?",v:"the best, warmer, more beautiful",s:"Spring is the best season where I live because it's warmer and more beautiful.",e:"Which is the worst season?"}
+];
+
+const GUIDED = [
+{t:"📱 Phones",x:"Compare iPhone, Samsung and Xiaomi. Choose the best and explain.",h:"Talk about price, camera, battery: 'Xiaomi is cheaper than… but the iPhone has the best camera.'"},
+{t:"✈️ City break",x:"Compare Paris, Rome and London. Choose one destination and give reasons.",h:"Use: more historic, more expensive, the most beautiful, the best food."},
+{t:"💻 Learning",x:"Compare online learning and classroom learning. Give reasons for your choice.",h:"Use: more convenient, more effective, more social, cheaper."},
+{t:"🚗 Transport",x:"Compare a car, a bike and the bus for getting to school. Choose the best.",h:"Use: faster, cheaper, greener, more comfortable, the most reliable."},
+{t:"🏠 Living",x:"Compare living in a city, a town and a village. Which is the best for you?",h:"Use: busier, quieter, more crowded, safer, more peaceful."},
+{t:"🍽️ Dinner",x:"Compare cooking at home, a café and a restaurant for dinner tonight.",h:"Use: cheaper, healthier, more delicious, faster, the best."},
+{t:"🐶 Pets",x:"Compare a dog, a cat and a fish as a pet for a small flat. Choose one.",h:"Use: friendlier, easier, cleaner, the most independent."},
+{t:"📺 Free time",x:"Compare watching films, playing games and reading. Which is the best hobby?",h:"Use: more relaxing, more exciting, more creative, more fun."},
+{t:"🏖️ Holiday",x:"Compare a beach holiday, a mountain holiday and a city holiday.",h:"Use: more relaxing, more exciting, more peaceful, the best."},
+{t:"☕ Drinks",x:"Compare tea, coffee and water for the morning. Choose the best.",h:"Use: stronger, healthier, sweeter, the most refreshing."},
+{t:"🎓 Subjects",x:"Compare English, maths and science. Which is the most useful for the future?",h:"Use: harder, more useful, more practical, more interesting."},
+{t:"🛒 Shopping",x:"Compare a market, a supermarket and online shopping. Choose the best for food.",h:"Use: cheaper, fresher, more convenient, the best quality."},
+{t:"📷 Gadgets",x:"Compare a phone camera, a tablet and a laptop for making videos.",h:"Use: more portable, more powerful, easier, the best."},
+{t:"⚽ Sports",x:"Compare football, basketball and swimming. Which is the best for fitness?",h:"Use: more tiring, healthier, more fun, the most popular."},
+{t:"🏙️ Cities",x:"Compare your hometown with the capital city. Which is better to live in?",h:"Use: bigger, busier, cheaper, safer, more exciting."},
+{t:"💼 Jobs",x:"Compare being a teacher, a doctor and an engineer. Choose the best job.",h:"Use: more stressful, better-paid, more important, more interesting."},
+{t:"🎵 Music",x:"Compare pop, rock and classical music. Which is the best to study to?",h:"Use: more relaxing, louder, more exciting, calmer."},
+{t:"🍕 Fast food",x:"Compare pizza, burgers and kebabs. Choose the most delicious.",h:"Use: more delicious, unhealthier, cheaper, more filling."},
+{t:"📚 Books vs film",x:"Compare reading a book and watching its film. Which is better?",h:"Use: more exciting, more detailed, faster, more relaxing."},
+{t:"🌍 Languages",x:"Compare English, Spanish and German to learn. Which is the most useful?",h:"Use: harder, more useful, more popular, more beautiful."}
+];
+
+const SPEED = [
+"Compare your city and Istanbul.","Compare your old school and your current school.","Compare your childhood and now.","Compare your old phone and your new phone.","Compare summer and winter.","Compare cats and dogs.","Compare books and films.","Compare cooking at home and eating out.","Compare two cities you know.","Compare online and classroom learning.","Compare cars and bikes.","Compare your two favourite foods.","Compare weekdays and weekends.","Compare tea and coffee.","Compare football and basketball.","Compare your phone and your friend's phone.","Compare living in a city and a village.","Compare two languages.","Compare your two favourite singers.","Compare shopping online and in shops.","Compare a beach holiday and a city holiday.","Compare maths and English.","Compare morning and night.","Compare two restaurants you know.","Compare your two best friends (kindly!).","Compare buses and trains.","Compare reading and gaming.","Compare your country and another country.","Compare social media apps.","Compare this year and last year."
+];
+
+const STORY = [
+{t:"🏫 School then & now",x:"My first school vs my current school"},
+{t:"📱 Phone upgrade",x:"My old phone vs my new phone"},
+{t:"🏖️ Best holiday",x:"My last holiday vs my best holiday ever"},
+{t:"⏳ Five years",x:"My life five years ago vs now"},
+{t:"🏠 Homes",x:"My old home vs my home today"},
+{t:"👫 Friends",x:"My friends as a child vs my friends now"}
+];
+
+const THISTHAT = ["Cats or dogs?","Summer or winter?","Netflix or YouTube?","Tea or coffee?","Pizza or burgers?","Books or films?","City or village?","Beach or mountains?","Football or basketball?","Morning or night?","Online or in-store shopping?","Car or bike?","Bus or train?","Phone or laptop?","Music or podcasts?","Cooking or ordering food?","Texting or calling?","Sweet or salty?","Hot or cold weather?","Gym or running outside?","English or maths?","Instagram or TikTok?","Apartment or house?","Cinema or home streaming?","Early bird or night owl?","Window or aisle seat?","Spring or autumn?","Comedy or action films?","Cash or card?","Plan ahead or be spontaneous?","Big city or small town?","Tablet or desktop?","Sea or pool?","Sneakers or boots?","Pen or pencil?","Save or spend?","Dogs at home or cats at home?","Quiet café or busy café?","Fruit or chocolate?","Holiday abroad or at home?","Action or comedy?","Newspaper or news app?","Bath or shower?","Hot chocolate or coffee?","Camping or hotel?","Walk or drive?","Pop or rock?","Breakfast or dinner?","Weekday or weekend?","Single player or multiplayer?"];
+
+const WYR = ["Would you rather live in the biggest city or the smallest village?","Would you rather have the fastest car or the biggest house?","Would you rather be the smartest student or the most athletic student?","Would you rather have a longer holiday or a shorter working week?","Would you rather be richer or healthier?","Would you rather have the newest phone or the most expensive watch?","Would you rather travel to the hottest country or the coldest country?","Would you rather have more money or more free time?","Would you rather be more famous or more talented?","Would you rather eat the most delicious food or the healthiest food forever?","Would you rather have a bigger family or a quieter home?","Would you rather speak more languages or play more instruments?","Would you rather be the strongest or the fastest person you know?","Would you rather live somewhere warmer or somewhere greener?","Would you rather have a more exciting job or a more relaxing job?","Would you rather read the longest book or watch the longest film?","Would you rather have the best teacher or the easiest exams?","Would you rather be braver or kinder?","Would you rather own a faster computer or a bigger TV?","Would you rather have a more comfortable bed or a tastier breakfast?","Would you rather visit the most historic city or the most modern city?","Would you rather have shorter days or longer nights?","Would you rather be more patient or more confident?","Would you rather earn more or work less?","Would you rather live in a busier place or a more peaceful place?","Would you rather have the cheapest phone or the most reliable phone?","Would you rather be funnier or more serious?","Would you rather have a smaller car or a bigger bike?","Would you rather take a cheaper trip now or a better trip next year?","Would you rather be the youngest or the oldest in your group?","Would you rather have more friends or closer friends?","Would you rather live by the sea or in the mountains?","Would you rather have a more creative job or a better-paid job?","Would you rather sleep more or eat more?","Would you rather be more organized or more relaxed?","Would you rather have the fastest internet or the most storage?","Would you rather be more famous online or more respected at work?","Would you rather have warmer winters or cooler summers?","Would you rather drive a more stylish car or a more reliable car?","Would you rather learn the hardest language or the most useful one?"];
+
+const DEBATE = [
+"Books are better than movies.","Living in a city is better than living in the countryside.","Online learning is more effective than classroom learning.","Summer holidays are better than winter holidays.","Cats are better pets than dogs.","Cooking at home is healthier than eating out.","Public transport is better than cars.","Free time is more important than money.","Texting is more convenient than calling.","Football is more exciting than basketball.","Phones are more useful than laptops.","Travelling abroad is better than travelling in your own country.","Social media does more good than harm.","Mornings are more productive than evenings.","Sport is more important than art at school.","Living with family is better than living alone.","A short, exciting holiday is better than a long, relaxing one.","Shopping online is better than shopping in stores.","English is the most useful subject at school.","Reading the news is better than watching it.","Saving money is wiser than spending it.","Big families are happier than small families.","Working from home is better than working in an office.","Tea is better than coffee.","Spending on experiences is better than spending on things."];
+
+const FSW = ["is taller than you","wakes up earlier than you","has a newer phone than you","has the biggest family in the class","has the most interesting hobby","speaks more languages than you","lives farther from school than you","is older than you","has a longer name than you","drinks more coffee than you","sleeps more than you at weekends","has visited a more famous city than you","is better at maths than you","has a smaller pet than you","watches more films than you","has the longest journey to class","studies harder than you (they say!)","likes spicier food than you","has been to a hotter country than you","is more organized than you","has more brothers and sisters than you","prefers winter to summer","can run faster than you","has a more colourful bag than you","goes to bed later than you","has the oldest shoes in the room","reads more books than you","plays a sport more often than you","has a bigger breakfast than you","is calmer before exams than you"];
+
+const BINGO_POOL = ["someone younger than you","someone with more siblings","someone with a bigger house","someone who studies harder","someone who owns the newest phone","someone taller than you","someone who wakes up earlier","someone who lives farther away","someone with longer hair","someone who likes spicier food","someone who sleeps more","someone who reads more books","someone who is faster than you","someone with an older car","someone who travels more","someone calmer than you","someone who eats healthier","someone with a smaller pet","someone who watches more films","someone who drinks more water","someone busier than you","someone more organized","someone who likes colder weather","someone with a longer journey","someone who plays more sport","someone happier on Mondays","someone with a bigger family","someone who is more patient","someone who walks more","someone with a quieter home","someone who saves more money","someone braver than you"];
+
+const BUILDER = [
+{words:["My","phone","is","faster","than","yours"],ans:"My phone is faster than yours"},
+{words:["This","is","the","best","day","ever"],ans:"This is the best day ever"},
+{words:["She","is","taller","than","her","sister"],ans:"She is taller than her sister"},
+{words:["Gold","is","more","expensive","than","silver"],ans:"Gold is more expensive than silver"},
+{words:["He","is","the","fastest","runner","here"],ans:"He is the fastest runner here"},
+{words:["This","book","is","more","interesting","than","that","one"],ans:"This book is more interesting than that one"},
+{words:["Today","is","colder","than","yesterday"],ans:"Today is colder than yesterday"},
+{words:["It","was","the","worst","film","ever"],ans:"It was the worst film ever"},
+{words:["My","bag","is","bigger","than","his"],ans:"My bag is bigger than his"},
+{words:["This","is","the","most","beautiful","city"],ans:"This is the most beautiful city"},
+{words:["A","train","is","more","comfortable","than","a","bus"],ans:"A train is more comfortable than a bus"},
+{words:["She","is","happier","than","last","year"],ans:"She is happier than last year"},
+{words:["This","is","the","cheapest","ticket"],ans:"This is the cheapest ticket"},
+{words:["Maths","is","more","difficult","than","art"],ans:"Maths is more difficult than art"},
+{words:["He","has","the","most","points"],ans:"He has the most points"},
+{words:["This","road","is","longer","than","that","road"],ans:"This road is longer than that road"},
+{words:["My","new","phone","is","much","better"],ans:"My new phone is much better"},
+{words:["She","is","the","kindest","teacher"],ans:"She is the kindest teacher"},
+{words:["This","café","is","busier","than","the","other","one"],ans:"This café is busier than the other one"},
+{words:["It","is","the","tallest","building","in","town"],ans:"It is the tallest building in town"}
+];
+
+const ROBOT = [
+{bad:"She is more taller than me.",ans:"She is taller than me.",why:"Don't use 'more' with short adjectives. Use ONLY 'taller'."},
+{bad:"This phone is expensiver.",ans:"This phone is more expensive.",why:"Long adjectives (3 syllables) use 'more', not '-er'."},
+{bad:"Ali is the most tallest boy.",ans:"Ali is the tallest boy.",why:"Never use 'most' with '-est'. Choose one: 'the tallest'."},
+{bad:"My bag is big than yours.",ans:"My bag is bigger than yours.",why:"You need the comparative form 'bigger', and double the 'g'."},
+{bad:"This is more cheap than that.",ans:"This is cheaper than that.",why:"Short adjective: add '-er' → 'cheaper', not 'more cheap'."},
+{bad:"He is gooder than me at chess.",ans:"He is better than me at chess.",why:"'Good' is irregular: good → better → the best."},
+{bad:"This is the baddest day.",ans:"This is the worst day.",why:"'Bad' is irregular: bad → worse → the worst."},
+{bad:"Paris is more beautifuller than Rome.",ans:"Paris is more beautiful than Rome.",why:"Use 'more beautiful' only — never 'more' + '-er' together."},
+{bad:"She is the most fast runner.",ans:"She is the fastest runner.",why:"Short adjective: '-est' → 'the fastest', not 'the most fast'."},
+{bad:"My house is more big than yours.",ans:"My house is bigger than yours.",why:"Short adjective: 'bigger' (double 'g'), not 'more big'."},
+{bad:"This is the most easy test.",ans:"This is the easiest test.",why:"'Easy' ends in -y: 'the easiest'."},
+{bad:"He is taller then me.",ans:"He is taller than me.",why:"Use 'than' (comparison), not 'then' (time)."},
+{bad:"It is the most good restaurant.",ans:"It is the best restaurant.",why:"'Good' is irregular: the best, not 'the most good'."},
+{bad:"This car is more faster.",ans:"This car is faster.",why:"Remove 'more'. 'Faster' is already comparative."},
+{bad:"She is happyer than before.",ans:"She is happier than before.",why:"'Happy' → change y to i: 'happier'."},
+{bad:"This is most interesting book.",ans:"This is the most interesting book.",why:"Superlatives need 'the': 'the most interesting'."},
+{bad:"He runs more fast than me.",ans:"He runs faster than me.",why:"Use the comparative adverb 'faster', not 'more fast'."},
+{bad:"My phone is better than your phone is more new.",ans:"My phone is newer than yours.",why:"Keep it simple: 'newer than yours'."},
+{bad:"This is the expensivest watch.",ans:"This is the most expensive watch.",why:"Long adjective: 'the most expensive', not '-est'."},
+{bad:"Winter is more cold than autumn.",ans:"Winter is colder than autumn.",why:"Short adjective: 'colder', not 'more cold'."}
+];
+
+const DETECTIVE = [
+{title:"The two cafés",text:"There are two cafés on my street. The first one is bigger and brighter than the second, but the second is cheaper. The coffee is stronger in the first café, and the cakes are more delicious there too. For me, the second café is the best because it's the quietest and the friendliest. There is one mistake: 'The staff are more nicer in the second one.'",key:"Comparatives: bigger, brighter, cheaper, stronger, more delicious. Superlatives: the best, the quietest, the friendliest. ❌ Mistake: 'more nicer' → should be 'nicer' (never 'more' + '-er')."},
+{title:"Two phones",text:"My old phone was slower and heavier than my new one. The new phone has a better camera and a bigger screen. It is also more expensive, but the battery lasts longer. Honestly, it is the best phone I have ever had. The only problem: 'It is the most fastest phone in the shop.'",key:"Comparatives: slower, heavier, better, bigger, more expensive, longer. Superlative: the best. ❌ Mistake: 'the most fastest' → 'the fastest'."},
+{title:"City vs village",text:"Life in the city is busier and noisier than life in the village. The village is more peaceful and the air is cleaner. Shops in the city are closer and the transport is faster. The village has the friendliest people and the most beautiful views. Mistake to find: 'The city is more safer at night.'",key:"Comparatives: busier, noisier, more peaceful, cleaner, closer, faster. Superlatives: the friendliest, the most beautiful. ❌ Mistake: 'more safer' → 'safer'."},
+{title:"My two sisters",text:"My two sisters are very different. Aylin is older and taller than Defne, but Defne is funnier and more confident. Aylin is the most organized person in our house, and Defne is the kindest. Mistake to find: 'Defne is more older than me.'",key:"Comparatives: older, taller, funnier, more confident. Superlatives: the most organized, the kindest. ❌ Mistake: 'more older' → 'older'."},
+{title:"Holiday choice",text:"Last summer was more exciting than this summer. We went to a hotter country with cheaper food and better weather. The beaches were more beautiful and the hotel was more comfortable. It was the best holiday of my life. Find the mistake: 'The flights were expensiver this year.'",key:"Comparatives: more exciting, hotter, cheaper, better, more beautiful, more comfortable. Superlative: the best. ❌ Mistake: 'expensiver' → 'more expensive'."},
+{title:"Two restaurants",text:"The Italian restaurant is more popular than the Turkish one, but the Turkish one is cheaper and the portions are bigger. The service is faster at the Italian place. For families, the Turkish restaurant is the best because it's the friendliest and the most relaxing. Mistake: 'The pizza is more tastier there.'",key:"Comparatives: more popular, cheaper, bigger, faster. Superlatives: the best, the friendliest, the most relaxing. ❌ Mistake: 'more tastier' → 'tastier'."},
+{title:"Then and now",text:"Five years ago, I was shyer and less confident than now. School was harder and the days felt longer. Today my English is much better and my life is more interesting. This is the happiest period of my life. Find the mistake: 'I am more busier now than before.'",key:"Comparatives: shyer, less confident, harder, longer, better, more interesting. Superlative: the happiest. ❌ Mistake: 'more busier' → 'busier'."},
+{title:"Transport debate",text:"In my city, the metro is faster and more reliable than the bus, but the bus is cheaper. Cycling is the healthiest and the greenest option, but also the most tiring. Walking is the slowest but the most relaxing. Mistake to find: 'The metro is the most fastest in rush hour.'",key:"Comparatives: faster, more reliable, cheaper. Superlatives: the healthiest, the greenest, the most tiring, the slowest, the most relaxing. ❌ Mistake: 'the most fastest' → 'the fastest'."}
+];
+
+const READING = [
+{title:"Two Holidays",text:"Last year my family took two very different holidays. In the summer, we went to a busy beach town. It was hotter and more crowded than our winter trip, and the hotel was bigger but more expensive. The food was cheaper near the beach, and the sea was warmer than we expected. My little brother said it was the best holiday of his life because the days were longer and there was more to do.\n\nIn the winter, we visited a small village in the mountains. It was much quieter and more peaceful than the beach. The air was cleaner and the views were the most beautiful I have ever seen. However, it was also colder, and the journey was longer and more tiring. For me, the mountain trip was more relaxing, but the beach holiday was more exciting. If you ask my parents, the village was the best because it was the cheapest and the calmest.",
+q:[
+{t:"mc",q:"Which holiday was more crowded?",o:["The beach town","The mountain village","Both the same"],a:0},
+{t:"tf",q:"The mountain village had cleaner air than the beach town.",a:true},
+{t:"tf",q:"The writer thinks the beach holiday was more relaxing.",a:false},
+{t:"short",q:"Why did the little brother love the beach? (one reason)",a:"The days were longer / there was more to do / it was the best holiday."},
+{t:"find",q:"Find ONE superlative in the text.",a:"e.g. 'the best holiday', 'the most beautiful', 'the cheapest', 'the calmest'."}
+]},
+{title:"Choosing a Phone",text:"When I bought a new phone, I compared three models. The first was the cheapest, but it was also the slowest and had the worst camera. The second was more expensive, with a faster processor and a better screen. The third phone was the most expensive of all, but it had the best camera, the biggest battery and the most modern design.\n\nIn the end, I chose the second phone. It was more reliable than the cheapest one and more affordable than the most expensive one. The battery lasts longer than my old phone, and the screen is brighter and clearer. My friend bought the most expensive model and says it is better, but for me the second phone is the most sensible choice because it is good value for money.",
+q:[
+{t:"mc",q:"Which phone had the best camera?",o:["The first (cheapest)","The second","The third (most expensive)"],a:2},
+{t:"tf",q:"The writer chose the most expensive phone.",a:false},
+{t:"tf",q:"The second phone was more reliable than the cheapest one.",a:true},
+{t:"short",q:"Why did the writer choose the second phone? (one reason)",a:"It was more reliable / more affordable / the most sensible / good value."},
+{t:"find",q:"Find ONE comparative in the text.",a:"e.g. 'more expensive', 'faster', 'better', 'brighter', 'clearer', 'longer'."}
+]},
+{title:"City Life vs Village Life",text:"My cousin lives in a big city, but I live in a small village, and we often argue about which is better. The city is busier, noisier and more exciting than my village. There are more shops, more jobs and the transport is faster and more frequent. My cousin says the city is the best place for young people because there is always more to do.\n\nHowever, I think my village is better in many ways. It is quieter, safer and more peaceful. The air is cleaner, the people are friendlier, and life is cheaper. The biggest advantage is that everything is calmer and less stressful. My cousin's flat is smaller and more expensive than my family's house. In my opinion, the village is the healthiest and the most relaxing place to live, even if the city is more convenient.",
+q:[
+{t:"mc",q:"What is the 'biggest advantage' of the village, according to the writer?",o:["It is cheaper","Everything is calmer and less stressful","There are more jobs"],a:1},
+{t:"tf",q:"The cousin's flat is bigger than the writer's house.",a:false},
+{t:"tf",q:"The writer thinks the city is more convenient.",a:true},
+{t:"short",q:"Give one reason the cousin prefers the city.",a:"More to do / busier / more exciting / more shops / more jobs / faster transport."},
+{t:"find",q:"Find ONE superlative about the village.",a:"e.g. 'the healthiest', 'the most relaxing', 'the biggest advantage'."}
+]},
+{title:"The Best Café in Town",text:"There are three cafés near my school, and they are all quite different. Café Mavi is the cheapest, and it is also the busiest because students love the low prices. The coffee is good, but the tables are smaller and the music is louder than in the other cafés. Café Gül is more expensive, but it is more comfortable and much quieter, so it is better for studying.\n\nThe newest one, Café Deniz, has the most modern design and the friendliest staff. The cakes there are the most delicious I have ever tried, but they are also the most expensive. For a quick coffee with friends, Café Mavi is the best. For studying, Café Gül is more suitable. But for a special treat, Café Deniz is the nicest. It really depends on what you want.",
+q:[
+{t:"mc",q:"Which café is the best for studying?",o:["Café Mavi","Café Gül","Café Deniz"],a:1},
+{t:"tf",q:"Café Deniz has the friendliest staff.",a:true},
+{t:"tf",q:"Café Mavi is the most expensive.",a:false},
+{t:"short",q:"Why is Café Mavi the busiest?",a:"It is the cheapest / students love the low prices."},
+{t:"find",q:"Find TWO superlatives in the text.",a:"e.g. 'the cheapest', 'the busiest', 'the most modern', 'the friendliest', 'the most delicious', 'the most expensive', 'the best', 'the nicest'."}
+]},
+{title:"Sport and Health",text:"My doctor says I should do more exercise, so I compared three sports. Swimming is the healthiest for the whole body, and it is gentler on the knees than running. However, it is less convenient because the pool is farther from my house. Running is cheaper and easier to start because you only need shoes, but it is more tiring and harder on the legs.\n\nCycling is somewhere in between. It is faster than running and more fun than swimming for me. It is also greener than driving, which is better for the city. In the end, I decided that cycling is the best choice because it is the most enjoyable and the most practical. The most important thing, my doctor says, is to choose the sport you enjoy the most, because then you will do it more often.",
+q:[
+{t:"mc",q:"Which sport is the gentlest on the knees?",o:["Running","Swimming","Cycling"],a:1},
+{t:"tf",q:"Running is more convenient than swimming for the writer.",a:true},
+{t:"tf",q:"The writer chose swimming in the end.",a:false},
+{t:"short",q:"Why did the writer choose cycling?",a:"It is the most enjoyable / the most practical / faster / more fun / greener."},
+{t:"find",q:"Find ONE comparative and ONE superlative.",a:"Comparative e.g. 'gentler', 'cheaper', 'faster'. Superlative e.g. 'the healthiest', 'the best', 'the most enjoyable'."}
+]}
+];
+
+const WRITING = [
+{t:"Two friends",x:"Compare two of your friends (kindly!).",lang:"taller, funnier, more patient, more confident, the kindest",model:"I have two close friends, Mert and Can. Mert is taller and more confident than Can, and he is funnier in groups. Can is quieter, but he is more patient and more reliable. Mert is better at sport, while Can is the most organized person I know. They are both great friends, but Can is the calmest and Mert is the most exciting. For different days, I need different friends!"},
+{t:"Two cities",x:"Compare two cities you know.",lang:"bigger, busier, more historic, cheaper, the most beautiful",model:"İzmir and Denizli are both lovely, but they are very different. İzmir is bigger, busier and more crowded than Denizli. It has more shops and the sea is closer. Denizli is smaller and cheaper, and the people are friendlier. The most beautiful place near Denizli is Pamukkale, which is the most famous in the region. For a holiday, İzmir is more exciting, but for daily life, Denizli is the most comfortable for me."},
+{t:"Two countries",x:"Compare two countries.",lang:"hotter, more famous, more expensive, the most popular",model:"Turkey and Italy are both popular with tourists. Italy is more famous for art, but Turkey is cheaper and the food is more varied. The weather in southern Turkey is hotter than in northern Italy. Both have amazing history, but Turkey has the most beautiful coastline for me. Italy is more expensive, especially the cities. In the end, Turkey is the best value, while Italy is the most romantic."},
+{t:"Two schools",x:"Compare your old school and your current school.",lang:"bigger, stricter, more modern, the best",model:"My current school is bigger and more modern than my old school. The teachers are friendlier and the lessons are more interesting. My old school was smaller and stricter, and the building was older. However, my old school was closer to my house, so the journey was shorter. My current school has the best library and the most helpful teachers, so it is the better school for me overall."},
+{t:"Two restaurants",x:"Compare two restaurants you like.",lang:"cheaper, more delicious, busier, the friendliest",model:"There are two restaurants I love. The first is cheaper and busier, with bigger portions and faster service. The second is more expensive, but the food is more delicious and the place is quieter. The second has the friendliest staff and the most comfortable seats. For a quick lunch, the first is better. For a special dinner, the second is the best choice."},
+{t:"The best holiday",x:"Describe the best holiday you have ever had.",lang:"the most exciting, the most beautiful, warmer, better",model:"The best holiday I have ever had was a trip to Antalya. It was more exciting than any other holiday because the beaches were the most beautiful I had seen. The weather was warmer and sunnier than at home, and the food was better and cheaper. The hotel had the biggest pool and the friendliest staff. It was the most relaxing week of my year, and I want to go back."},
+{t:"The most useful invention",x:"Describe the most useful invention for you.",lang:"the most useful, more important, faster, easier",model:"For me, the most useful invention is the smartphone. It is more important than any other gadget because it does everything. It is faster than a computer for messages and easier to carry. The biggest advantage is that it connects me to the whole world. Some people say the internet is more useful, but the smartphone is the most practical because it puts the internet in my pocket."},
+{t:"The most exciting experience",x:"Describe the most exciting experience of your life.",lang:"the most exciting, scarier, faster, the best",model:"The most exciting experience of my life was my first flight. It was scarier than I expected at first, but also the most amazing feeling. The take-off was faster and louder than I imagined. From the window, the clouds were the most beautiful thing I had ever seen. It was better than any film. Now, flying is more normal for me, but that first time is still the best memory."},
+{t:"Phone vs laptop",x:"Compare a phone and a laptop. Which is better for you?",lang:"more portable, more powerful, more useful, the best",model:"My phone and my laptop are both important, but they are good for different things. My phone is more portable and more convenient, so I use it more often. My laptop is more powerful and better for writing and homework. The screen is bigger and typing is faster. For school, the laptop is the best, but for daily life, the phone is the most useful. If I could keep only one, I would keep my phone."},
+{t:"Online vs classroom",x:"Compare online and classroom learning.",lang:"more convenient, more effective, more social, cheaper",model:"Online learning and classroom learning both have advantages. Online learning is more convenient and often cheaper, because you can study at home. However, classroom learning is more social and, for me, more effective, because I can speak more and ask questions faster. The biggest advantage of the classroom is the teacher's help. In my opinion, a mix is the best, but the classroom is more motivating for me."},
+{t:"Two seasons",x:"Compare two seasons in your country.",lang:"hotter, colder, more beautiful, the best",model:"In my country, summer and spring are very different. Summer is hotter and longer, and the days are sunnier. Spring is cooler and, for me, more beautiful, because everything is greener. Summer is better for the beach, but spring is the most comfortable for walking. The biggest difference is the temperature. Overall, spring is the best season for me because it is not as hot as summer."},
+{t:"Two hobbies",x:"Compare two of your hobbies.",lang:"more relaxing, more creative, more tiring, the most fun",model:"My two favourite hobbies are reading and football. Reading is more relaxing and quieter, and I can do it anywhere. Football is more tiring but also more fun and more social. Reading is better for the evening, while football is the best at weekends. The biggest difference is that one is calm and one is active. For me, football is the most exciting, but reading is the most peaceful."}
+];
+
+const PROJECTS = [
+{t:"📱 Project 1: Three smartphones",x:"Compare 3 smartphones (price, camera, battery, design). Make a chart, present for 2 minutes, and write a recommendation: 'The best phone is… because…'"},
+{t:"✈️ Project 2: Three destinations",x:"Compare 3 holiday destinations (weather, price, things to do, food). Chart + presentation + a written recommendation for a friend."},
+{t:"🍽️ Project 3: Three restaurants",x:"Compare 3 local restaurants (price, food, service, atmosphere). Chart + 'mystery reviewer' presentation + recommendation."},
+{t:"💼 Project 4: Three careers",x:"Compare 3 careers (salary, stress, free time, usefulness). Chart + presentation + which is the best for you and why."},
+{t:"🎓 Project 5: Three universities",x:"Compare 3 universities or courses (cost, location, reputation, subjects). Chart + presentation + written choice."},
+{t:"🌍 Project 6: Three countries",x:"Compare 3 countries to visit (cost, climate, culture, safety). Chart + travel-agent presentation + recommendation."}
+];
+
+const PET = [
+{t:"🏖️ Holidays",a:"Photo A: a busy beach with many people, sunny and hot.",b:"Photo B: a quiet mountain path with trees and snow.",v:"more crowded, more peaceful, hotter, colder, more relaxing",m:"In the first photo, the beach is much more crowded and hotter than the mountain in the second photo. The mountain looks colder but more peaceful. I prefer the beach because it is more exciting and warmer, but some people find the mountains more relaxing."},
+{t:"🍔 Food",a:"Photo A: a plate of fast food (burger and chips).",b:"Photo B: a fresh, colourful salad.",v:"unhealthier, fresher, more delicious, more filling",m:"The food in the first photo is more filling but unhealthier than the salad in the second photo. The salad looks fresher and healthier. I think the burger is more delicious, but the salad is the better choice for your body."},
+{t:"🏫 School",a:"Photo A: students working alone at computers.",b:"Photo B: students talking together in a group.",v:"quieter, more social, more focused, more fun",m:"In the first photo, the students are quieter and more focused than in the second photo. Group work looks more social and more fun. I prefer group work because it is more enjoyable, but working alone is better for difficult tasks."},
+{t:"🎮 Hobbies",a:"Photo A: a person reading a book in a park.",b:"Photo B: friends playing a video game indoors.",v:"more relaxing, more exciting, quieter, more social",m:"The first photo is calmer and more relaxing than the second one. Gaming with friends looks more exciting and more social. I think reading is more peaceful, but playing games is more fun with friends."},
+{t:"⚽ Sports",a:"Photo A: a crowded football stadium.",b:"Photo B: two people playing tennis on a quiet court.",v:"more crowded, louder, quieter, more exciting",m:"The stadium in the first photo is much louder and more crowded than the tennis court. Tennis looks quieter and calmer. For me, football is more exciting because of the crowd, but tennis is more relaxing to play."},
+{t:"📱 Technology",a:"Photo A: an old phone with buttons.",b:"Photo B: a new smartphone with a big screen.",v:"older, more modern, simpler, more advanced",m:"The phone in the first photo is much older and simpler than the smartphone in the second photo. The new phone is more modern and more advanced. I prefer the smartphone because it is more useful, but the old phone was easier to use."},
+{t:"🛍️ Shopping",a:"Photo A: a busy outdoor market with stalls.",b:"Photo B: a quiet modern shopping mall.",v:"busier, cheaper, more modern, more comfortable",m:"The market in the first photo is busier and cheaper than the mall in the second photo. The mall looks more modern and more comfortable. I prefer the market because the food is fresher, but the mall is better in bad weather."},
+{t:"👨‍👩‍👧 Family activities",a:"Photo A: a family having a picnic outdoors.",b:"Photo B: a family watching TV at home.",v:"more active, more relaxing, healthier, more comfortable",m:"In the first photo, the family is more active and the picnic looks healthier than staying inside. Watching TV at home is more comfortable and more relaxing. I prefer the picnic because fresh air is better, but the sofa is cosier in winter."}
+];
+
+const MISTAKES = [
+{wrong:"more taller",right:"taller",why:"Turkish uses 'daha' (=more) for everything, so learners add 'more' to short adjectives too. In English, short adjectives take ONLY '-er'.",trick:"One word, one ending. If it's short, just add -er. 'More' + '-er' = ❌.",task:"Fix 5: more older, more cheaper, more bigger, more faster, more colder."},
+{wrong:"more cheaper",right:"cheaper",why:"Same cause: double comparative. 'Cheaper' already means 'more cheap'.",trick:"Cover 'more' with your finger and read again: 'cheaper' sounds complete. Keep it!",task:"Say 10 short adjectives in their comparative form in 30 seconds: big→…, hot→…, cheap→…"},
+{wrong:"most fastest",right:"the fastest",why:"Double superlative. 'Fastest' already contains 'most'. Also remember 'the'.",trick:"'-est' = 'the most'. You can't say it twice. Add 'the', drop 'most'.",task:"Fix 5: most biggest, most tallest, most cheapest, most happiest, most easiest."},
+{wrong:"best than",right:"better than",why:"'Best' is a superlative (one of a group). For comparing TWO things you need 'better than'.",trick:"'than' = compare two = comparative. So: 'better than', not 'best than'.",task:"Choose: 'This pizza is (better/best) than that one.' → better. Now make 5 of your own."},
+{wrong:"then (for comparison)",right:"than",why:"'then' = time (first… then…). 'than' = comparison. They sound similar but are different words.",trick:"thAn = compAre. theN = whe N (time).",task:"Fill: 'He is taller ___ me.' / 'I ate, ___ I slept.' → than / then."},
+{wrong:"most better",right:"better OR the best",why:"'Better' is already comparative; 'most' doesn't fit. Use 'better' (two) or 'the best' (group).",trick:"better = step up once. the best = top of the group. Never 'most better'.",task:"Correct: 'This is most better.' → 'This is better.' or 'This is the best.' Make 3 examples."},
+{wrong:"He is more clever as me",right:"He is cleverer than me",why:"Two errors: use '-er' (or 'more' with long words, not both) and use 'than', not 'as', for difference. 'as…as' is only for equality.",trick:"Difference → 'than'. Same → 'as…as'.",task:"Make one 'than' sentence and one 'as…as' sentence about two friends."},
+{wrong:"the most tall building",right:"the tallest building",why:"Short adjectives form the superlative with '-est', not 'the most'.",trick:"Short word? Use '-est'. Long word (3+ syllables)? Use 'the most'.",task:"Fix: the most big, the most small, the most old, the most new, the most cold."}
+];
+
+const GRAMMAR_QUIZ = [
+{q:"My brother is ___ than me.",o:["taller","more tall","tallest"],a:0},
+{q:"This is ___ phone in the shop.",o:["the most expensive","the expensivest","most expensive"],a:0},
+{q:"A train is ___ than a bus.",o:["more comfortable","comfortabler","most comfortable"],a:0},
+{q:"She is the ___ student in the class.",o:["best","better","most best"],a:0},
+{q:"Today is ___ than yesterday.",o:["hotter","more hot","hottest"],a:0},
+{q:"This exercise is ___ than that one.",o:["easier","more easy","easiest"],a:0},
+{q:"Everest is ___ mountain in the world.",o:["the highest","the most high","highest"],a:0},
+{q:"My day was ___ than yours.",o:["worse","badder","more bad"],a:0},
+{q:"He runs ___ than his friend.",o:["faster","more fast","fastest"],a:0},
+{q:"This is ___ day of my life!",o:["the best","the most good","the better"],a:0}
+];
+
+const TEST = [
+{sec:"Grammar",q:"This box is ___ than that one.",o:["heavier","more heavy","heaviest"],a:0},
+{sec:"Grammar",q:"She is the ___ person I know.",o:["kindest","most kind","kinder"],a:0},
+{sec:"Grammar",q:"Maths is ___ than art for me.",o:["more difficult","difficulter","most difficult"],a:0},
+{sec:"Grammar",q:"This is ___ café in town.",o:["the best","the most good","the better"],a:0},
+{sec:"Grammar",q:"July is ___ than June.",o:["hotter","more hot","hottest"],a:0},
+{sec:"Grammar",q:"He is ___ than his brother.",o:["taller","more taller","tallest"],a:0},
+{sec:"Grammar",q:"This phone is ___ than my old one.",o:["more reliable","reliabler","most reliable"],a:0},
+{sec:"Grammar",q:"It was ___ film of the year.",o:["the worst","the baddest","the most bad"],a:0},
+{sec:"Grammar",q:"My new bike is ___ than the old one.",o:["better","gooder","more good"],a:0},
+{sec:"Grammar",q:"This is ___ exercise in the book.",o:["the easiest","the most easy","the easyest"],a:0},
+{sec:"Vocabulary",q:"Opposite of 'cheaper': ___",o:["more expensive","expensiver","cheapest"],a:0},
+{sec:"Vocabulary",q:"Comparative of 'good': ___",o:["better","gooder","best"],a:0},
+{sec:"Vocabulary",q:"Superlative of 'happy': ___",o:["the happiest","the most happy","the happyest"],a:0},
+{sec:"Vocabulary",q:"Comparative of 'big': ___",o:["bigger","more big","biggest"],a:0},
+{sec:"Vocabulary",q:"Superlative of 'beautiful': ___",o:["the most beautiful","the beautifulest","the more beautiful"],a:0},
+{sec:"Vocabulary",q:"Comparative of 'bad': ___",o:["worse","badder","worst"],a:0},
+{sec:"Vocabulary",q:"Superlative of 'far': ___",o:["the farthest","the farrest","the most far"],a:0},
+{sec:"Vocabulary",q:"Comparative of 'easy': ___",o:["easier","more easy","easyer"],a:0},
+{sec:"Error correction",q:"Choose the CORRECT sentence:",o:["She is taller than me.","She is more taller than me.","She is tallest than me."],a:0},
+{sec:"Error correction",q:"Choose the CORRECT sentence:",o:["This is the most interesting book.","This is most interesting book.","This is the interestingest book."],a:0},
+{sec:"Error correction",q:"Choose the CORRECT sentence:",o:["He is better than me at chess.","He is gooder than me at chess.","He is best than me at chess."],a:0},
+{sec:"Error correction",q:"Choose the CORRECT sentence:",o:["Ali is the tallest boy.","Ali is the most tallest boy.","Ali is the tallest boy than all."],a:0},
+{sec:"Error correction",q:"Choose the CORRECT sentence:",o:["Winter is colder than autumn.","Winter is more cold than autumn.","Winter is colder then autumn."],a:0},
+{sec:"Error correction",q:"Choose the CORRECT sentence:",o:["This is the cheapest ticket.","This is the most cheap ticket.","This is the cheapest ticket than all."],a:0},
+{sec:"Sentence building",q:"Best order: 'faster / is / my phone / than / yours'",o:["My phone is faster than yours","My phone faster is than yours","Faster my phone is than yours"],a:0},
+{sec:"Sentence building",q:"Best order: 'the / this / best / is / day'",o:["This is the best day","This the best is day","This is best the day"],a:0},
+{sec:"Sentence building",q:"Best order: 'more / gold / than / expensive / silver / is'",o:["Gold is more expensive than silver","Gold more expensive is than silver","Gold is expensive more than silver"],a:0},
+{sec:"Sentence building",q:"Best order: 'than / today / colder / yesterday / is'",o:["Today is colder than yesterday","Today colder is than yesterday","Today is than colder yesterday"],a:0},
+{sec:"Sentence building",q:"Best order: 'runner / the / he / fastest / is'",o:["He is the fastest runner","He is fastest the runner","He the fastest is runner"],a:0},
+{sec:"Sentence building",q:"Best order: 'interesting / this / more / book / is'",o:["This book is more interesting","This book more interesting is","This is book more interesting"],a:0}
+];
+
+const HOMEWORK = [
+{d:"Day 1 — Short adjectives",items:["Vocabulary: learn 10 short adjectives + comparatives (tall, big, cheap…).","Grammar: write 5 sentences with '-er than'.","Sentence creation: compare 3 things in your room.","Speaking: record 30 seconds comparing two foods.","Mini writing: 3 sentences comparing summer and winter.","✅ Reflection: Can I use '-er than' without 'more'?"]},
+{d:"Day 2 — Long adjectives",items:["Vocabulary: 10 long adjectives (expensive, interesting…).","Grammar: 5 sentences with 'more … than'.","Sentence creation: compare two cities.","Speaking: 30 seconds comparing two films.","Mini writing: 3 sentences about your phone vs an old one.","✅ Reflection: Do I use 'more' only with long words?"]},
+{d:"Day 3 — Irregulars (good/bad/far)",items:["Vocabulary: good→better→best, bad→worse→worst, far→further→furthest.","Grammar: 6 sentences with irregular forms.","Sentence creation: best and worst of your week.","Speaking: 45 seconds — your best and worst day.","Mini writing: 4 sentences using better/worse/best.","✅ Reflection: Can I avoid 'gooder' and 'baddest'?"]},
+{d:"Day 4 — Superlatives",items:["Vocabulary: review 15 adjectives + superlatives.","Grammar: 6 superlative sentences with 'the … est' and 'the most …'.","Sentence creation: the best/worst/biggest in your town.","Speaking: 60 seconds — the best place in your city.","Mini writing: 4 superlative sentences about your country.","✅ Reflection: Do I remember 'the' before superlatives?"]},
+{d:"Day 5 — Mixed & intensifiers",items:["Vocabulary: review weak/strong adjectives.","Grammar: 6 sentences with much/a bit/slightly + comparative.","Sentence creation: compare 3 transport options.","Speaking: 60 seconds comparing two hobbies.","Mini writing: 5 sentences with intensifiers.","✅ Reflection: Can I make differences bigger/smaller with intensifiers?"]},
+{d:"Day 6 — Speaking fluency",items:["Vocabulary: quick recall — 20 forms in 2 minutes.","Grammar: redo 'Fix the Robot' (10 items).","Sentence creation: 5 'This or That' answers with reasons.","Speaking: 90 seconds — your life 5 years ago vs now.","Mini writing: a short paragraph comparing two friends.","✅ Reflection: Can I speak for 90 seconds without stopping?"]},
+{d:"Day 7 — Review & test",items:["Vocabulary: test yourself on 30 adjectives.","Grammar: take the Final Review Test (aim 80%+).","Sentence creation: write your 5 best comparison sentences.","Speaking: PET photo task — compare two photos for 1 minute.","Mini writing: 80-word comparison of two places.","✅ Reflection: Which rule do I still need to practise next week?"]}
+];
+
+const BRIDGE = [
+{exam:"PET Speaking (Part 2)",text:"You compare two photographs and say which you prefer. Use: 'In the first photo… is more crowded than… I prefer… because it's more relaxing.' Practise in the PET tab.",model:"In the first photo the beach is busier and hotter than the park in the second photo. I prefer the park because it looks more peaceful."},
+{exam:"PET Writing (Part 2/3)",text:"In an email or story you often compare options: 'This café is cheaper than that one, and the cakes are the best.'",model:"The new restaurant is better than the old one because the food is fresher and the prices are lower."},
+{exam:"PET Reading",text:"Texts and reviews use comparatives/superlatives to give opinions. You must understand which thing is bigger, cheaper, the best, etc.",model:"'The second hotel was more comfortable but more expensive' → Which was cheaper? The first."},
+{exam:"IELTS Speaking (Part 1 & 3)",text:"You compare past and present, or two options: 'Cities today are busier than in the past.' Adding intensifiers (far, significantly) raises your band.",model:"Living in a big city is far more convenient than living in the countryside, but it's also considerably more stressful."},
+{exam:"IELTS Writing Task 1",text:"You describe data and compare numbers: 'Sales were higher in June than in May; the highest figure was in December.'",model:"The figure for cars was significantly higher than for bikes, and it reached the highest point in 2020."},
+{exam:"IELTS Writing Task 2",text:"You compare ideas and arguments: 'Public transport is more sustainable than private cars.' Comparatives structure your whole argument.",model:"Online education is more flexible than traditional study, but face-to-face classes are arguably more effective for younger learners."}
+];
+
+/* ============================================================
+   STATE + CORE UI
+   ============================================================ */
+const TABS=[
+ ["p-home","🏠 Home"],["p-grammar","⚙️ Grammar"],["p-vocab","🃏 Vocabulary"],["p-speaking","🗣️ Speaking"],
+ ["p-games","🎮 Games"],["p-builder","🧩 Builder"],["p-reading","📚 Reading"],["p-writing","✍️ Writing"],
+ ["p-pet","🎓 PET / IELTS"],["p-mistakes","🇹🇷 Mistakes"],["p-test","✅ Test"],["p-homework","🗓️ Homework"]
+];
+let state={score:0,streak:0,seen:new Set(),badges:new Set()};
+const BADGES=[
+ {id:"first",ico:"⭐",name:"First Points",cond:s=>s.score>=10},
+ {id:"fifty",ico:"🔥",name:"50 Club",cond:s=>s.score>=50},
+ {id:"century",ico:"💯",name:"Centurion",cond:s=>s.score>=100},
+ {id:"streak5",ico:"⚡",name:"5 Streak",cond:s=>s.streak>=5},
+ {id:"explorer",ico:"🧭",name:"Explorer",cond:s=>s.seen.size>=6},
+ {id:"champion",ico:"🏆",name:"Champion",cond:s=>s.score>=250}
+];
+
+function buildTabs(){
+  const bar=document.getElementById('tabBar');
+  TABS.forEach(([id,label],i)=>{
+    const b=document.createElement('button');
+    b.className='tab-btn'+(i===0?' active':'');b.textContent=label;
+    b.onclick=()=>showTab(id,b);
+    bar.appendChild(b);
+  });
+}
+function showTab(id,btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  state.seen.add(id);updateDash();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function addScore(n){state.score+=n;updateDash();}
+function updateDash(){
+  document.getElementById('d-score').textContent=state.score;
+  document.getElementById('d-streak').textContent=state.streak;
+  BADGES.forEach(b=>{if(!state.badges.has(b.id)&&b.cond(state)){state.badges.add(b.id);celebrate();}});
+  document.getElementById('d-badges').textContent=state.badges.size+' / '+BADGES.length;
+  const pct=Math.min(100,Math.round(state.seen.size/TABS.length*100));
+  document.getElementById('progressBar').style.width=pct+'%';
+  renderBadges();
+}
+function renderBadges(){
+  const box=document.getElementById('badges');if(!box)return;box.innerHTML='';
+  BADGES.forEach(b=>{
+    const d=document.createElement('div');
+    d.className='badge'+(state.badges.has(b.id)?' earned':'');
+    d.innerHTML=`<span class="ico">${b.ico}</span> <span>${b.name}</span>`;
+    box.appendChild(d);
+  });
+}
+
+/* theme */
+function initTheme(){
+  const btn=document.getElementById('themeBtn');
+  btn.onclick=()=>{
+    const dark=document.documentElement.getAttribute('data-theme')==='dark';
+    document.documentElement.setAttribute('data-theme',dark?'light':'dark');
+    btn.textContent=dark?'🌙 Dark':'☀️ Light';
+  };
+}
+
+/* ============================================================
+   RENDERERS
+   ============================================================ */
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+/* Warm-ups */
+function renderWarmups(){
+  const g=document.getElementById('warmup-grid');g.innerHTML='';
+  WARMUPS.forEach(w=>{
+    const c=document.createElement('div');c.className='fc';c.onclick=()=>c.classList.toggle('flip');
+    c.innerHTML=`<div class="fc-inner">
+      <div class="fc-face fc-front"><div class="word" style="font-size:1.1rem">${esc(w.q)}</div><div class="ipa">tap for help →</div></div>
+      <div class="fc-face fc-back">
+        <p><b>Sample:</b> ${esc(w.s)}</p>
+        <p><b>Follow-up:</b> ${esc(w.f)}</p>
+        <p><b>Extension:</b> ${esc(w.e)}</p>
+        <p><b>Useful words:</b> <span class="muted">${esc(w.v)}</span></p>
+      </div></div>`;
+    g.appendChild(c);
+  });
+}
+
+/* Vocab flashcards + table + filter */
+function vocabCats(){return ['All',...Array.from(new Set(VOCAB.map(v=>v.cat)))];}
+let vocabOrder=[...VOCAB];
+function initVocabFilter(){
+  const sel=document.getElementById('vocab-filter');
+  vocabCats().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o);});
+  buildVocabTable();renderFlashcards();
+}
+function shuffleVocab(){vocabOrder=[...vocabOrder].sort(()=>Math.random()-.5);renderFlashcards();}
+function flipAll(){document.querySelectorAll('#flashcards .fc').forEach(c=>c.classList.toggle('flip'));}
+function renderFlashcards(){
+  const f=document.getElementById('vocab-filter').value;
+  const list=vocabOrder.filter(v=>f==='All'||v.cat===f);
+  document.getElementById('vocab-count').textContent=list.length+' cards';
+  const g=document.getElementById('flashcards');g.innerHTML='';
+  list.forEach(v=>{
+    const c=document.createElement('div');c.className='fc';c.onclick=()=>c.classList.toggle('flip');
+    c.innerHTML=`<div class="fc-inner">
+      <div class="fc-face fc-front"><div class="word">${esc(v.w)}</div><div class="ipa">${esc(v.ipa)}</div><div class="chip">${esc(v.cat)}</div></div>
+      <div class="fc-face fc-back">
+        <p><b>${esc(v.w)}</b> = ${esc(v.tr)}</p>
+        <p>📈 ${esc(v.c)}<br>🏆 ${esc(v.s)}</p>
+        <p><i>${esc(v.ex)}</i></p>
+        <p>💬 ${esc(v.q)}</p>
+        <p class="muted">🔗 ${esc(v.col)}</p>
+        <p style="color:var(--bad)">${esc(v.mis)}</p>
+      </div></div>`;
+    g.appendChild(c);
+  });
+}
+function buildVocabTable(){
+  const tb=document.querySelector('#vocab-table tbody');tb.innerHTML='';
+  VOCAB.forEach(v=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td><b>${esc(v.w)}</b><br><span class="muted">${esc(v.ipa)}</span></td><td>${esc(v.tr)}</td><td>${esc(v.c)}</td><td>${esc(v.s)}</td><td style="color:var(--bad)">${esc(v.mis)}</td>`;
+    tb.appendChild(tr);
+  });
+}
+
+/* Frames */
+function renderFrames(){
+  const g=document.getElementById('frames-grid');g.innerHTML='';
+  FRAMES.forEach((f,i)=>{
+    const d=document.createElement('div');d.className='callout';
+    d.innerHTML=`<b>${i+1}.</b> ${esc(f)}`;g.appendChild(d);
+  });
+}
+
+/* Speaking questions */
+function speakTopics(){return ['All',...Array.from(new Set(SPEAKQS.map(q=>q.t)))];}
+function initSpeakFilter(){
+  const sel=document.getElementById('speak-filter');
+  speakTopics().forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;sel.appendChild(o);});
+  renderSpeakQs();
+}
+function renderSpeakQs(){
+  const f=document.getElementById('speak-filter').value;
+  const list=SPEAKQS.filter(q=>f==='All'||q.t===f);
+  const g=document.getElementById('speakq-grid');g.innerHTML='';
+  list.forEach(q=>{
+    const c=document.createElement('div');c.className='fc';c.style.height='200px';c.onclick=()=>c.classList.toggle('flip');
+    c.innerHTML=`<div class="fc-inner">
+      <div class="fc-face fc-front"><div class="chip">${esc(q.t)}</div><div class="word" style="font-size:1.05rem">${esc(q.q)}</div><div class="ipa">tap for help →</div></div>
+      <div class="fc-face fc-back">
+        <p><b>Useful:</b> <span class="muted">${esc(q.v)}</span></p>
+        <p><b>Sample:</b> ${esc(q.s)}</p>
+        <p><b>Extension:</b> ${esc(q.e)}</p>
+      </div></div>`;
+    g.appendChild(c);
+  });
+}
+
+/* Guided / story / debate / fsw / projects / pet / mistakes / bridge / homework */
+function cardGrid(id,arr,fn){const g=document.getElementById(id);g.innerHTML='';arr.forEach((x,i)=>{const d=document.createElement('div');d.className='card';d.style.margin='0';d.innerHTML=fn(x,i);g.appendChild(d);});}
+function renderGuided(){const g=document.getElementById('guided-grid');g.innerHTML='';GUIDED.forEach(x=>{const d=document.createElement('div');d.className='callout';d.innerHTML=`<b>${esc(x.t)}</b><br>${esc(x.x)}<br><span class="muted">💡 ${esc(x.h)}</span>`;g.appendChild(d);});}
+function renderStory(){const g=document.getElementById('story-grid');g.innerHTML='';STORY.forEach(x=>{const d=document.createElement('div');d.className='callout good';d.innerHTML=`<b>${esc(x.t)}</b><br>${esc(x.x)}`;g.appendChild(d);});}
+function renderDebate(){const g=document.getElementById('debate-grid');g.innerHTML='';DEBATE.forEach((x,i)=>{const d=document.createElement('div');d.className='callout';d.innerHTML=`<b>Card ${i+1}.</b> "${esc(x)}"<br><span class="muted">Agree or disagree? Give 2 reasons and compare an alternative.</span>`;g.appendChild(d);});}
+function renderFSW(){const g=document.getElementById('fsw-grid');g.innerHTML='';FSW.forEach(x=>{const d=document.createElement('div');d.className='callout';d.innerHTML=`Find someone who <b>${esc(x)}</b>: ____________________`;g.appendChild(d);});}
+function renderProjects(){const g=document.getElementById('projects-grid');g.innerHTML='';PROJECTS.forEach(x=>{const d=document.createElement('div');d.className='callout good';d.innerHTML=`<b>${esc(x.t)}</b><br>${esc(x.x)}`;g.appendChild(d);});}
+function renderPET(){const g=document.getElementById('pet-grid');g.innerHTML='';PET.forEach(x=>{const d=document.createElement('div');d.className='card';d.style.margin='0';d.innerHTML=`<h3>${esc(x.t)}</h3><p>📷 <b>A:</b> ${esc(x.a)}</p><p>📷 <b>B:</b> ${esc(x.b)}</p><p><b>Target words:</b> <span class="muted">${esc(x.v)}</span></p><p><b>Prompts:</b> Which do you prefer? Why? Which looks more relaxing/exciting?</p><details class="key"><summary>Model answer</summary><p>${esc(x.m)}</p></details>`;g.appendChild(d);});}
+function renderMistakes(){const g=document.getElementById('mistakes-grid');g.innerHTML='';MISTAKES.forEach((x,i)=>{const d=document.createElement('div');d.className='card';d.style.margin='10px 0';d.innerHTML=`<h3>${i+1}. <s style="color:var(--bad)">${esc(x.wrong)}</s> → <span style="color:var(--good)">${esc(x.right)}</span></h3><p><b>Why:</b> ${esc(x.why)}</p><p>🧠 <b>Memory trick:</b> ${esc(x.trick)}</p><div class="callout warn"><b>Practice:</b> ${esc(x.task)}</div>`;g.appendChild(d);});}
+function renderBridge(){const g=document.getElementById('bridge');g.innerHTML='';BRIDGE.forEach(x=>{const d=document.createElement('div');d.className='callout';d.innerHTML=`<b>${esc(x.exam)}</b><br>${esc(x.text)}<br><span class="muted">📝 Model: <i>${esc(x.model)}</i></span>`;g.appendChild(d);});}
+function renderHomework(){const g=document.getElementById('homework-grid');g.innerHTML='';HOMEWORK.forEach(x=>{const d=document.createElement('div');d.className='card';d.style.margin='10px 0';d.innerHTML=`<h3>${esc(x.d)}</h3><ul class="clean">${x.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;g.appendChild(d);});}
+
+/* Detective & Reading */
+function renderDetective(){const g=document.getElementById('detective-grid');g.innerHTML='';DETECTIVE.forEach((x,i)=>{const d=document.createElement('div');d.className='card';d.style.margin='10px 0';d.innerHTML=`<h3>🔍 Case ${i+1}: ${esc(x.title)}</h3><p>${esc(x.text)}</p><details class="key"><summary>Show answer key</summary><p>${esc(x.key)}</p></details>`;g.appendChild(d);});}
+function renderReading(){
+  const g=document.getElementById('reading-grid');g.innerHTML='';
+  READING.forEach((r,ri)=>{
+    const d=document.createElement('div');d.className='card';d.style.margin='12px 0';
+    let qs='';
+    r.q.forEach((q,qi)=>{
+      if(q.t==='mc'){qs+=`<div class="q"><b>Q${qi+1} (multiple choice).</b> ${esc(q.q)}<div class="opts">${q.o.map((o,oi)=>`<button class="opt" onclick="checkReading(this,${oi===q.a})">${esc(o)}</button>`).join('')}</div></div>`;}
+      else if(q.t==='tf'){qs+=`<div class="q"><b>Q${qi+1} (true/false).</b> ${esc(q.q)}<div class="opts"><button class="opt" onclick="checkReading(this,${q.a===true})">True</button><button class="opt" onclick="checkReading(this,${q.a===false})">False</button></div></div>`;}
+      else{qs+=`<div class="q"><b>Q${qi+1} (${q.t==='find'?'find the form':'short answer'}).</b> ${esc(q.q)}<details class="key"><summary>Answer</summary><p class="answer">${esc(q.a)}</p></details></div>`;}
+    });
+    d.innerHTML=`<h3>📖 Text ${ri+1}: ${esc(r.title)}</h3><p style="white-space:pre-line">${esc(r.text)}</p>${qs}`;
+    g.appendChild(d);
+  });
+}
+function checkReading(btn,ok){
+  const opts=btn.parentElement.querySelectorAll('.opt');opts.forEach(o=>o.disabled=true);
+  if(ok){btn.classList.add('correct');state.streak++;addScore(10);}
+  else{btn.classList.add('wrong');state.streak=0;updateDash();
+    opts.forEach(o=>{if(o.getAttribute('onclick').includes('true)'))o.classList.add('correct');});}
+}
+
+/* Generic auto-check quiz (grammar quiz + final test) */
+function renderQuiz(containerId,data,showSec){
+  const c=document.getElementById(containerId);c.innerHTML='';
+  data.forEach((item,idx)=>{
+    const q=document.createElement('div');q.className='q';q.dataset.answer=item.a;
+    q.innerHTML=`${showSec?`<div class="chip">${esc(item.sec)}</div>`:''}<b>${idx+1}.</b> ${esc(item.q)}
+      <div class="opts">${item.o.map((o,oi)=>`<button class="opt" onclick="pickOpt(this,${oi},${item.a},'${containerId}')">${esc(o)}</button>`).join('')}</div>`;
+    c.appendChild(q);
+  });
+}
+function pickOpt(btn,chosen,correct,cid){
+  const opts=btn.parentElement.querySelectorAll('.opt');
+  if(btn.parentElement.dataset.locked)return;
+  btn.parentElement.dataset.locked='1';
+  opts.forEach((o,i)=>{o.disabled=true;if(i===correct)o.classList.add('correct');});
+  if(chosen===correct){btn.classList.add('correct');state.streak++;addScore(10);}
+  else{btn.classList.add('wrong');state.streak=0;updateDash();}
+}
+/* Final test grading */
+function gradeTest(){
+  const qs=document.querySelectorAll('#test .q');let correct=0,answered=0;
+  qs.forEach(q=>{
+    const picked=q.querySelector('.opt.correct.picked')||[...q.querySelectorAll('.opt')].find(o=>o.classList.contains('correct')&&o.classList.contains('chosen'));
+  });
+  // simpler: recount based on chosen
+  let total=TEST.length;let got=0;
+  document.querySelectorAll('#test .q').forEach(q=>{
+    const chosen=q.querySelector('.opt.chosen');
+    if(chosen&&chosen.dataset.correct==='1')got++;
+  });
+  const pct=Math.round(got/total*100);
+  const el=document.getElementById('test-result');
+  let msg= pct>=90?'🏆 Mastery!':pct>=70?'👍 Good A2 control':pct>=50?'📈 Developing':'🔁 Keep practising';
+  el.innerHTML=`<b>${got}/${total} = ${pct}%</b> — ${msg}`;
+  if(pct>=80)celebrate();
+}
+function renderTest(){
+  const c=document.getElementById('test');c.innerHTML='';
+  TEST.forEach((item,idx)=>{
+    const q=document.createElement('div');q.className='q';
+    q.innerHTML=`<div class="chip">${esc(item.sec)}</div><b>${idx+1}.</b> ${esc(item.q)}
+      <div class="opts">${item.o.map((o,oi)=>`<button class="opt" data-correct="${oi===item.a?1:0}" onclick="pickTest(this)">${esc(o)}</button>`).join('')}</div>`;
+    c.appendChild(q);
+  });
+}
+function pickTest(btn){
+  const opts=btn.parentElement.querySelectorAll('.opt');
+  opts.forEach(o=>o.classList.remove('chosen','correct','wrong'));
+  btn.classList.add('chosen');
+}
+
+/* Sentence builder (drag & drop) */
+let dragEl=null;
+function renderBuilder(){
+  const c=document.getElementById('builder');c.innerHTML='';
+  const pick=[...BUILDER].sort(()=>Math.random()-.5).slice(0,10);
+  pick.forEach((item,idx)=>{
+    const words=[...item.words].sort(()=>Math.random()-.5);
+    const sb=document.createElement('div');sb.className='sb';sb.dataset.ans=item.ans.toLowerCase();
+    sb.innerHTML=`<b>${idx+1}. Build the sentence:</b>
+      <div class="tokens">${words.map(w=>`<span class="token" draggable="true">${esc(w)}</span>`).join('')}</div>
+      <div class="drop"></div>
+      <button class="btn small" onclick="checkBuilder(this)">Check ✓</button> <span class="msg muted"></span>`;
+    c.appendChild(sb);
+  });
+  wireDnD();
+}
+function wireDnD(){
+  document.querySelectorAll('#builder .token').forEach(t=>{
+    t.addEventListener('dragstart',()=>{dragEl=t;t.classList.add('dragging');});
+    t.addEventListener('dragend',()=>{t.classList.remove('dragging');});
+    t.addEventListener('click',()=>{ // tap fallback
+      const sb=t.closest('.sb');const drop=sb.querySelector('.drop');const tokens=sb.querySelector('.tokens');
+      (t.parentElement===drop?tokens:drop).appendChild(t);
+    });
+  });
+  document.querySelectorAll('#builder .drop, #builder .tokens').forEach(zone=>{
+    zone.addEventListener('dragover',e=>e.preventDefault());
+    zone.addEventListener('drop',e=>{e.preventDefault();if(dragEl)zone.appendChild(dragEl);});
+  });
+}
+function checkBuilder(btn){
+  const sb=btn.closest('.sb');const drop=sb.querySelector('.drop');const msg=sb.querySelector('.msg');
+  const built=[...drop.querySelectorAll('.token')].map(t=>t.textContent).join(' ').toLowerCase();
+  if(built===sb.dataset.ans){sb.classList.add('solved');msg.innerHTML='<span class="answer">Correct! +10</span>';msg.classList.remove('muted');if(!sb.dataset.done){sb.dataset.done=1;state.streak++;addScore(10);}celebrate();}
+  else{msg.textContent='Not yet — check the word order.';}
+}
+
+/* Fix the robot */
+function renderRobot(){
+  const c=document.getElementById('robot');c.innerHTML='';
+  const pick=[...ROBOT].sort(()=>Math.random()-.5).slice(0,10);
+  pick.forEach((item,idx)=>{
+    const d=document.createElement('div');d.className='sb';d.dataset.ans=item.ans.toLowerCase().replace(/[.,!?]/g,'').trim();
+    d.innerHTML=`<b>${idx+1}. 🤖 Robot says:</b> <s style="color:var(--bad)">${esc(item.bad)}</s>
+      <input type="text" placeholder="Type the correct sentence…" style="width:100%;padding:9px;margin-top:8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--text)">
+      <button class="btn small" onclick="checkRobot(this,${JSON.stringify(item.why).replace(/"/g,'&quot;')})">Check ✓</button>
+      <span class="msg muted"></span>`;
+    c.appendChild(d);
+  });
+}
+function checkRobot(btn,why){
+  const sb=btn.closest('.sb');const inp=sb.querySelector('input');const msg=sb.querySelector('.msg');
+  const val=inp.value.toLowerCase().replace(/[.,!?]/g,'').trim().replace(/\s+/g,' ');
+  if(val===sb.dataset.ans){sb.classList.add('solved');msg.innerHTML='<span class="answer">✅ Fixed! +10</span>';msg.classList.remove('muted');if(!sb.dataset.done){sb.dataset.done=1;state.streak++;addScore(10);}celebrate();}
+  else{msg.innerHTML='❌ Not quite. 💡 '+esc(why);}
+}
+
+/* Random generators */
+const POOLS={warmup:()=>WARMUPS.map(w=>w.q),speakq:()=>SPEAKQS.map(q=>'['+q.t+'] '+q.q),speed:()=>SPEED,thisthat:()=>THISTHAT,wyr:()=>WYR};
+function randomFrom(key){
+  const arr=POOLS[key]();const pick=arr[Math.floor(Math.random()*arr.length)];
+  document.getElementById(key+'-display').textContent=pick;
+}
+function renderThisThat(){const g=document.getElementById('thisthat-grid');g.innerHTML='';THISTHAT.slice(0,18).forEach(x=>{const d=document.createElement('div');d.className='callout';d.innerHTML=esc(x);g.appendChild(d);});}
+function renderWYR(){const g=document.getElementById('wyr-grid');g.innerHTML='';WYR.slice(0,16).forEach(x=>{const d=document.createElement('div');d.className='callout';d.innerHTML=esc(x);g.appendChild(d);});}
+
+/* Speed timer */
+let timerInt=null;
+function startTimer(sec){
+  clearInterval(timerInt);let t=sec;const el=document.getElementById('timer-display');el.textContent=t;
+  timerInt=setInterval(()=>{t--;el.textContent=t;if(t<=0){clearInterval(timerInt);el.textContent="⏰ Time!";}},1000);
+}
+
+/* Bingo */
+function makeBingo(){
+  const pool=[...BINGO_POOL].sort(()=>Math.random()-.5).slice(0,25);
+  const g=document.getElementById('bingo');g.innerHTML='';
+  pool.forEach((x,i)=>{
+    const c=document.createElement('div');c.className='cell';
+    if(i===12){c.classList.add('marked');c.textContent='★ FREE';}
+    else{c.textContent=x;c.onclick=()=>c.classList.toggle('marked');}
+    g.appendChild(c);
+  });
+}
+
+/* Wheel */
+const WHEEL_SEG=[["#3a6df0","This or That"],["#ff7a59","Would You Rather"],["#1fa971","Debate"],["#e8a33d","Speed Speaking"],["#9b59b6","Warm-up Q"],["#e2495a","PET Photo"]];
+function buildWheel(){
+  const svg=document.getElementById('wheel');const cx=115,cy=115,r=110,n=WHEEL_SEG.length;let html='';
+  for(let i=0;i<n;i++){
+    const a0=i/n*2*Math.PI-Math.PI/2,a1=(i+1)/n*2*Math.PI-Math.PI/2;
+    const x0=cx+r*Math.cos(a0),y0=cy+r*Math.sin(a0),x1=cx+r*Math.cos(a1),y1=cy+r*Math.sin(a1);
+    html+=`<path d="M${cx},${cy} L${x0},${y0} A${r},${r} 0 0 1 ${x1},${y1} Z" fill="${WHEEL_SEG[i][0]}"/>`;
+    const am=(a0+a1)/2,tx=cx+r*.6*Math.cos(am),ty=cy+r*.6*Math.sin(am);
+    html+=`<text x="${tx}" y="${ty}" fill="#fff" font-size="9" font-weight="700" text-anchor="middle" transform="rotate(${am*180/Math.PI+90},${tx},${ty})">${WHEEL_SEG[i][1]}</text>`;
+  }
+  html+=`<circle cx="${cx}" cy="${cy}" r="14" fill="#fff"/>`;
+  svg.innerHTML=html;
+}
+let wheelRot=0;
+function spinWheel(){
+  const n=WHEEL_SEG.length;const pick=Math.floor(Math.random()*n);
+  const turns=5*360;wheelRot+=turns+(360-pick*(360/n)-180/n);
+  const svg=document.getElementById('wheel');svg.style.transform=`rotate(${wheelRot}deg)`;
+  setTimeout(()=>{
+    const cat=WHEEL_SEG[pick][1];let prompt='';
+    if(cat==='This or That')prompt=THISTHAT[Math.floor(Math.random()*THISTHAT.length)];
+    else if(cat==='Would You Rather')prompt=WYR[Math.floor(Math.random()*WYR.length)];
+    else if(cat==='Debate')prompt='"'+DEBATE[Math.floor(Math.random()*DEBATE.length)]+'"';
+    else if(cat==='Speed Speaking')prompt=SPEED[Math.floor(Math.random()*SPEED.length)];
+    else if(cat==='Warm-up Q')prompt=WARMUPS[Math.floor(Math.random()*WARMUPS.length)].q;
+    else prompt=PET[Math.floor(Math.random()*PET.length)].t+': compare the two photos.';
+    document.getElementById('wheel-result').innerHTML=`<b>${cat}</b><br>${esc(prompt)}`;
+  },3600);
+}
+
+/* Voice recorder */
+function initRecorder(){
+  const btn=document.getElementById('recBtn');if(!btn)return;
+  let media,chunks=[],rec;
+  btn.onclick=async()=>{
+    const box=document.getElementById('recBox');const msg=document.getElementById('recMsg');
+    if(rec&&rec.state==='recording'){rec.stop();return;}
+    if(!navigator.mediaDevices){msg.textContent='Recording not supported in this browser.';return;}
+    try{
+      media=await navigator.mediaDevices.getUserMedia({audio:true});
+      rec=new MediaRecorder(media);chunks=[];
+      rec.ondataavailable=e=>chunks.push(e.data);
+      rec.onstop=()=>{
+        const blob=new Blob(chunks,{type:'audio/webm'});const url=URL.createObjectURL(blob);
+        const a=document.getElementById('recPlayback');a.src=url;a.style.display='inline-block';
+        box.classList.remove('recording');btn.textContent='🎙️ Record';msg.textContent='Listen back and compare with a model answer.';
+        media.getTracks().forEach(t=>t.stop());
+      };
+      rec.start();box.classList.add('recording');btn.textContent='⏹️ Stop';msg.textContent='Recording… speak now!';
+    }catch(e){msg.textContent='Microphone permission needed to record.';}
+  };
+}
+
+/* Confetti */
+function celebrate(){
+  const cv=document.getElementById('confetti');const ctx=cv.getContext('2d');
+  cv.width=innerWidth;cv.height=innerHeight;
+  const cols=['#3a6df0','#ff7a59','#1fa971','#e8a33d','#e2495a'];
+  let parts=Array.from({length:90},()=>({x:Math.random()*cv.width,y:-20,vx:(Math.random()-.5)*4,vy:Math.random()*3+2,c:cols[Math.floor(Math.random()*cols.length)],s:Math.random()*6+4,r:Math.random()*6}));
+  let frames=0;
+  (function anim(){
+    ctx.clearRect(0,0,cv.width,cv.height);
+    parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.r+=.1;ctx.fillStyle=p.c;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillRect(-p.s/2,-p.s/2,p.s,p.s);ctx.restore();});
+    frames++;if(frames<110)requestAnimationFrame(anim);else ctx.clearRect(0,0,cv.width,cv.height);
+  })();
+}
+
+/* ============================================================
+   INIT
+   ============================================================ */
+window.addEventListener('DOMContentLoaded',()=>{
+  buildTabs();initTheme();
+  document.getElementById('p-home').classList.add('active');
+  renderWarmups();initVocabFilter();renderFrames();initSpeakFilter();
+  renderGuided();renderStory();renderDebate();renderFSW();renderProjects();renderPET();
+  renderMistakes();renderBridge();renderHomework();renderDetective();renderReading();
+  renderThisThat();renderWYR();renderWriting();
+  renderQuiz('grammar-quiz',GRAMMAR_QUIZ,false);renderTest();
+  buildWheel();makeBingo();renderBuilder();renderRobot();initRecorder();
+  state.seen.add('p-home');updateDash();
+});
+function renderWriting(){const g=document.getElementById('writing-grid');g.innerHTML='';WRITING.forEach(x=>{const d=document.createElement('div');d.className='card';d.style.margin='0';d.innerHTML=`<h3>✍️ ${esc(x.t)}</h3><p>${esc(x.x)}</p><p><b>Useful language:</b> <span class="muted">${esc(x.lang)}</span></p><details class="key"><summary>Model answer</summary><p>${esc(x.model)}</p></details>`;g.appendChild(d);});}
+</script>
+</body>
+</html>
